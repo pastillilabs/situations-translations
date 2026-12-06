@@ -5,19 +5,19 @@
     <name></name>
     <message id="wlanscan_name">
         <source>WiFi Networks</source>
-        <translation type="unfinished">WiFi Networks</translation>
+        <translation>Wi-Fi мрежи</translation>
     </message>
     <message id="wlanscan_description">
         <source>Simple search for available WiFi networks</source>
-        <translation type="unfinished">Simple search for available WiFi networks</translation>
+        <translation>Просто търсене на налични Wi-Fi мрежи</translation>
     </message>
     <message id="wlanscanpro_name">
         <source>WiFi Networks Pro</source>
-        <translation type="unfinished">WiFi Networks Pro</translation>
+        <translation>Wi-Fi мрежи Pro</translation>
     </message>
     <message id="wlanscanpro_description">
         <source>Advanced search for available WiFi networks with address based search and scan interval selection</source>
-        <translation type="unfinished">Advanced search for available WiFi networks with address based search and scan interval selection</translation>
+        <translation>Разширено търсене на налични Wi-Fi мрежи с търсене по адрес и избор на интервал на сканиране</translation>
     </message>
     <message id="wlanscan_connection_name">
         <source>Network name</source>
@@ -25,7 +25,7 @@
     </message>
     <message id="wlanscan_connection_address">
         <source>Access point address</source>
-        <translation type="unfinished">Access point address</translation>
+        <translation>Адрес на точката за достъп</translation>
     </message>
     <message id="wlanscan_connections">
         <source>Networks</source>
@@ -41,36 +41,36 @@
     </message>
     <message id="wlanscan_interval">
         <source>Scan interval</source>
-        <translation type="unfinished">Scan interval</translation>
+        <translation>Интервал на сканиране</translation>
     </message>
     <message id="wlanscan_interval_minutes" numerus="yes">
         <source>%n minute(s)</source>
-        <translation type="unfinished">
-            <numerusform>%n minute</numerusform>
-            <numerusform>%n minutes</numerusform>
+        <translation>
+            <numerusform>%n минута</numerusform>
+            <numerusform>%n минути</numerusform>
         </translation>
     </message>
     <message id="wlanscan_scan_always">
         <source>Scan always
 (also when WiFi is off)</source>
-        <translation type="unfinished">Scan always
-(also when WiFi is off)</translation>
+        <translation>Сканирай винаги
+(дори когато Wi-Fi е изключен)</translation>
     </message>
     <message id="wlanscan_method">
         <source>Method</source>
-        <translation type="unfinished">Method</translation>
+        <translation>Метод</translation>
     </message>
     <message id="wlanscan_method_scanning">
         <source>Scan networks</source>
-        <translation type="unfinished">Scan networks</translation>
+        <translation>Сканиране на мрежи</translation>
     </message>
     <message id="wlanscan_method_active">
         <source>Active connection</source>
-        <translation type="unfinished">Active connection</translation>
+        <translation>Активна връзка</translation>
     </message>
     <message id="wlanscan_method_any">
         <source>Any connection</source>
-        <translation type="unfinished">Any connection</translation>
+        <translation>Всяка връзка</translation>
     </message>
 </context>
 </TS>

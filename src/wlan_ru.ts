@@ -9,7 +9,7 @@
     </message>
     <message id="wlan_description">
         <source>WiFi state setting</source>
-        <translation type="unfinished">WiFi state setting</translation>
+        <translation>Настройка состояния Wi-Fi</translation>
     </message>
 </context>
 </TS>

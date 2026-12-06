@@ -5,31 +5,31 @@
     <name></name>
     <message id="situation_edit">
         <source>Edit situation</source>
-        <translation type="unfinished">Edit situation</translation>
+        <translation>Изменить ситуацию</translation>
     </message>
     <message id="export">
         <source>Export</source>
-        <translation type="unfinished">Export</translation>
+        <translation>Экспорт</translation>
     </message>
     <message id="export_to">
         <source>Export to file</source>
-        <translation type="unfinished">Export to file</translation>
+        <translation>Экспорт в файл</translation>
     </message>
     <message id="export_warning">
         <source>Existing file will be overwritten!</source>
-        <translation type="unfinished">Existing file will be overwritten!</translation>
+        <translation>Существующий файл будет перезаписан!</translation>
     </message>
     <message id="import">
         <source>Import</source>
-        <translation type="unfinished">Import</translation>
+        <translation>Импорт</translation>
     </message>
     <message id="import_from">
         <source>Import from file</source>
-        <translation type="unfinished">Import from file</translation>
+        <translation>Импорт из файла</translation>
     </message>
     <message id="import_warning">
         <source>Current application data will be overwritten! Internet connection may be required for successful import!</source>
-        <translation type="unfinished">Current application data will be overwritten! Internet connection may be required for successful import!</translation>
+        <translation>Текущие данные приложения будут перезаписаны! Для успешного импорта может потребоваться подключение к Интернету.</translation>
     </message>
     <message id="situation_new">
         <source>Create new situation</source>
@@ -73,87 +73,87 @@
     </message>
     <message id="permission_query">
         <source>Situations requires some permissions to function correctly.</source>
-        <translation type="unfinished">Situations requires some permissions to function correctly.</translation>
+        <translation>Для правильной работы Situations требуются некоторые разрешения.</translation>
     </message>
     <message id="permission_query_background_location">
         <source>To be able to activate situations based on location information such as GPS, WiFi, Bluetooth or Network Cells, please allow Situations app to locate the device all of the time.
 
 Situations app uses the gathered location information locally and only to activate user defined situations.</source>
-        <translation type="unfinished">To be able to activate situations based on location information such as GPS, WiFi, Bluetooth or Network Cells, please allow Situations app to locate the device all of the time.
+        <translation>Чтобы активировать ситуации на основе данных о местоположении, таких как GPS, Wi-Fi, Bluetooth или сотовые сети, разрешите приложению Situations постоянно определять местоположение устройства.
 
-Situations app uses the gathered location information locally and only to activate user defined situations.</translation>
+Приложение Situations использует собранные данные о местоположении локально и только для активации ситуаций, заданных пользователем.</translation>
     </message>
     <message id="permission_query_do_not_disturb">
         <source>Please allow Situations to access Do Not Disturb mode.</source>
-        <translation type="unfinished">Please allow Situations to access Do Not Disturb mode.</translation>
+        <translation>Разрешите Situations доступ к режиму «Не беспокоить».</translation>
     </message>
     <message id="permission_query_system_settings">
         <source>Please allow Situations to modify system settings.</source>
-        <translation type="unfinished">Please allow Situations to modify system settings.</translation>
+        <translation>Разрешите Situations изменять системные настройки.</translation>
     </message>
     <message id="permission_query_battery_optimization">
         <source>To ensure smooth operation in background, please disable battery optimization for Situations.</source>
-        <translation type="unfinished">To ensure smooth operation in background, please disable battery optimization for Situations.</translation>
+        <translation>Для стабильной работы в фоновом режиме отключите оптимизацию батареи для Situations.</translation>
     </message>
     <message id="permission_query_auto_revoke">
         <source>To ensure smooth operation in background, please disable auto revoking permissions for Situations.</source>
-        <translation type="unfinished">To ensure smooth operation in background, please disable auto revoking permissions for Situations.</translation>
+        <translation>Для стабильной работы в фоновом режиме отключите автоматический отзыв разрешений для Situations.</translation>
     </message>
     <message id="permission_query_exact_alarms">
         <source>Situations requires ability to set exact alarms to function correctly.</source>
-        <translation type="unfinished">Situations requires ability to set exact alarms to function correctly.</translation>
+        <translation>Для правильной работы Situations необходимо разрешение на установку точных будильников.</translation>
     </message>
     <message id="permission_query_default_assistant">
         <source>To use this feature, Situations must be selected as the default Assistant application in system settings.</source>
-        <translation type="unfinished">To use this feature, Situations must be selected as the default Assistant application in system settings.</translation>
+        <translation>Чтобы использовать эту функцию, выберите Situations в системных настройках в качестве приложения-помощника по умолчанию.</translation>
     </message>
     <message id="permission_query_can_draw_overlay">
         <source>Please allow Situations to display over other apps.</source>
-        <translation type="unfinished">Please allow Situations to display over other apps.</translation>
+        <translation>Разрешите Situations отображаться поверх других приложений.</translation>
     </message>
     <message id="permission_query_notification_listener">
         <source>Please allow Situations to monitor notifications.</source>
-        <translation type="unfinished">Please allow Situations to monitor notifications.</translation>
+        <translation>Разрешите Situations отслеживать уведомления.</translation>
     </message>
     <message id="permission_query_location_services">
         <source>To use this feature, location services must be enabled in system settings.</source>
-        <translation type="unfinished">To use this feature, location services must be enabled in system settings.</translation>
+        <translation>Чтобы использовать эту функцию, включите службы геолокации в системных настройках.</translation>
     </message>
     <message id="permission_call_screening_service">
         <source>Please set Situations as a call screening application.</source>
-        <translation type="unfinished">Please set Situations as a call screening application.</translation>
+        <translation>Установите Situations в качестве приложения для фильтрации вызовов.</translation>
     </message>
     <message id="category_timelocation">
         <source>Time and Location</source>
-        <translation type="unfinished">Time and Location</translation>
+        <translation>Время и местоположение</translation>
     </message>
     <message id="category_device">
         <source>Device</source>
-        <translation type="unfinished">Device</translation>
+        <translation>Устройство</translation>
     </message>
     <message id="category_connectivity">
         <source>Connectivity</source>
-        <translation type="unfinished">Connectivity</translation>
+        <translation>Подключение</translation>
     </message>
     <message id="category_communications">
         <source>Communications</source>
-        <translation type="unfinished">Communications</translation>
+        <translation>Связь</translation>
     </message>
     <message id="category_ui">
         <source>User Interface</source>
-        <translation type="unfinished">User Interface</translation>
+        <translation>Интерфейс пользователя</translation>
     </message>
     <message id="category_action">
         <source>Action</source>
-        <translation type="unfinished">Action</translation>
+        <translation>Действие</translation>
     </message>
     <message id="select_icon">
         <source>Select icon</source>
-        <translation type="unfinished">Select icon</translation>
+        <translation>Выбрать значок</translation>
     </message>
     <message id="timeout">
         <source>Timeout</source>
-        <translation type="unfinished">Timeout</translation>
+        <translation>Тайм-аут</translation>
     </message>
     <message id="tab_actions">
         <source>What</source>
@@ -189,17 +189,17 @@ Situations app uses the gathered location information locally and only to activa
     </message>
     <message id="translations">
         <source>Translations</source>
-        <translation type="unfinished">Translations</translation>
+        <translation>Переводы</translation>
     </message>
     <message id="rate_app">
         <source>Please rate
 the app!</source>
-        <translation type="unfinished">Please rate
-the app!</translation>
+        <translation>Оцените
+приложение!</translation>
     </message>
     <message id="donate">
         <source>Please donate!</source>
-        <translation type="unfinished">Please donate!</translation>
+        <translation>Пожалуйста, пожертвуйте!</translation>
     </message>
     <message id="features">
         <source>Features</source>
@@ -211,7 +211,7 @@ the app!</translation>
     </message>
     <message id="application_locale">
         <source>Locale</source>
-        <translation type="unfinished">Locale</translation>
+        <translation>Язык</translation>
     </message>
     <message id="settings">
         <source>Settings</source>
@@ -239,19 +239,19 @@ the app!</translation>
     </message>
     <message id="application_theme">
         <source>Theme</source>
-        <translation type="unfinished">Theme</translation>
+        <translation>Тема</translation>
     </message>
     <message id="application_data">
         <source>Application data</source>
-        <translation type="unfinished">Application data</translation>
+        <translation>Данные приложения</translation>
     </message>
     <message id="clone">
         <source>Clone</source>
-        <translation type="unfinished">Clone</translation>
+        <translation>Клонировать</translation>
     </message>
     <message id="remove">
         <source>Remove</source>
-        <translation type="unfinished">Remove</translation>
+        <translation>Удалить</translation>
     </message>
     <message id="situation_home">
         <source>At home</source>
@@ -299,35 +299,35 @@ the app!</translation>
     </message>
     <message id="theme_system">
         <source>System</source>
-        <translation type="unfinished">System</translation>
+        <translation>Система</translation>
     </message>
     <message id="theme_light">
         <source>Light</source>
-        <translation type="unfinished">Light</translation>
+        <translation>Светлая</translation>
     </message>
     <message id="theme_dark">
         <source>Dark</source>
-        <translation type="unfinished">Dark</translation>
+        <translation>Тёмная</translation>
     </message>
     <message id="startup_type_boot">
         <source>After boot</source>
-        <translation type="unfinished">After boot</translation>
+        <translation>После загрузки</translation>
     </message>
     <message id="startup_type_any">
         <source>At any time</source>
-        <translation type="unfinished">At any time</translation>
+        <translation>В любое время</translation>
     </message>
     <message id="default_assistant_description">
         <source>To use this feature, Situations must be selected as the default Assistant application in system settings.</source>
-        <translation type="unfinished">To use this feature, Situations must be selected as the default Assistant application in system settings.</translation>
+        <translation>Чтобы использовать эту функцию, выберите Situations в системных настройках в качестве приложения-помощника по умолчанию.</translation>
     </message>
     <message id="location_services_description">
         <source>To use this feature, location services must be enabled in system settings.</source>
-        <translation type="unfinished">To use this feature, location setting must be enabled in system settings.</translation>
+        <translation>Чтобы использовать эту функцию, включите службы определения местоположения в системных настройках.</translation>
     </message>
     <message id="plugins_name">
         <source>Get all plugins!!</source>
-        <translation type="unfinished">Get all plugins!!</translation>
+        <translation>Получить все плагины!!</translation>
     </message>
     <message id="plugins_description">
         <source>***</source>
@@ -335,207 +335,207 @@ the app!</translation>
     </message>
     <message id="locale_system">
         <source>System</source>
-        <translation type="unfinished">System</translation>
+        <translation>Система</translation>
     </message>
     <message id="plugin_settings">
         <source>%1 Settings</source>
-        <translation type="unfinished">%1 Settings</translation>
+        <translation>Настройки %1</translation>
     </message>
     <message id="uninstall_feature">
         <source>Are you sure to uninstall feature: %1?</source>
-        <translation type="unfinished">Are you sure to uninstall feature %1?</translation>
+        <translation>Вы действительно хотите удалить функцию: %1?</translation>
     </message>
     <message id="uninstall">
         <source>Uninstall</source>
-        <translation type="unfinished">Uninstall</translation>
+        <translation>Удалить</translation>
     </message>
     <message id="remove_situation">
         <source>Are you sure to remove situation: %1?</source>
-        <translation type="unfinished">Are you sure to remove situation: %1?</translation>
+        <translation>Вы действительно хотите удалить ситуацию: %1?</translation>
     </message>
     <message id="remove_condition">
         <source>Are you sure to remove condition: %1?</source>
-        <translation type="unfinished">Are you sure to remove condition: %1?</translation>
+        <translation>Вы действительно хотите удалить условие: %1?</translation>
     </message>
     <message id="remove_action">
         <source>Are you sure to remove action: %1?</source>
-        <translation type="unfinished">Are you sure to remove action: %1?</translation>
+        <translation>Вы действительно хотите удалить действие: %1?</translation>
     </message>
     <message id="name">
         <source>Name</source>
-        <translation type="unfinished">Name</translation>
+        <translation>Имя</translation>
     </message>
     <message id="situation_automatic">
         <source>Automatic</source>
-        <translation type="unfinished">Automatic</translation>
+        <translation>Автоматически</translation>
     </message>
     <message id="situation_manual">
         <source>Manual</source>
-        <translation type="unfinished">Manual</translation>
+        <translation>Вручную</translation>
     </message>
     <message id="situation_timed">
         <source>Timed</source>
-        <translation type="unfinished">Timed</translation>
+        <translation>По времени</translation>
     </message>
     <message id="situation_mode">
         <source>Select mode</source>
-        <translation type="unfinished">Select mode</translation>
+        <translation>Выбрать режим</translation>
     </message>
     <message id="permissions_note">
         <source>Some required permissions are not granted:</source>
-        <translation type="unfinished">Some required permissions are not granted:</translation>
+        <translation>Не предоставлены некоторые необходимые разрешения:</translation>
     </message>
     <message id="situation_clone">
         <source>%1 (Copy)</source>
-        <translation type="unfinished">%1 (Copy)</translation>
+        <translation>%1 (копия)</translation>
     </message>
     <message id="done">
         <source>Done</source>
-        <translation type="unfinished">Done</translation>
+        <translation>Готово</translation>
     </message>
     <message id="importing">
         <source>Importing</source>
-        <translation type="unfinished">Importing</translation>
+        <translation>Импорт</translation>
     </message>
     <message id="exporting">
         <source>Exporting</source>
-        <translation type="unfinished">Exporting</translation>
+        <translation>Экспорт</translation>
     </message>
     <message id="icon">
         <source>Icon</source>
-        <translation type="unfinished">Icon</translation>
+        <translation>Значок</translation>
     </message>
     <message id="delay_milliseconds">
         <source>Delay (ms)</source>
-        <translation type="unfinished">Delay (ms)</translation>
+        <translation>Задержка (мс)</translation>
     </message>
     <message id="clear">
         <source>Clear</source>
-        <translation type="unfinished">Clear</translation>
+        <translation>Очистить</translation>
     </message>
     <message id="restore">
         <source>Restore</source>
-        <translation type="unfinished">Restore</translation>
+        <translation>Восстановить</translation>
     </message>
     <message id="icon_number">
         <source>Icon %1</source>
-        <translation type="unfinished">Icon %1</translation>
+        <translation>Значок %1</translation>
     </message>
     <message id="install_plugin">
         <source>Install %1</source>
-        <translation type="unfinished">Install %1</translation>
+        <translation>Установить %1</translation>
     </message>
     <message id="uninstall_plugin">
         <source>Uninstall %1</source>
-        <translation type="unfinished">Uninstall %1</translation>
+        <translation>Удалить %1</translation>
     </message>
     <message id="purchase_plugin_price">
         <source>Purchase %1 %2</source>
-        <translation type="unfinished">Purchase %1 %2</translation>
+        <translation>Купить %1 %2</translation>
     </message>
     <message id="action_stateful">
         <source>Action remembers previous state</source>
-        <translation type="unfinished">Action remembers previous state</translation>
+        <translation>Действие запоминает предыдущее состояние</translation>
     </message>
     <message id="action_stateless">
         <source>Action runs once</source>
-        <translation type="unfinished">Action runs once</translation>
+        <translation>Действие выполняется один раз</translation>
     </message>
     <message id="plugin_item_number">
         <source>%1 item %2</source>
-        <translation type="unfinished">%1 item %2</translation>
+        <translation>%1 элемент %2</translation>
     </message>
     <message id="action_add">
         <source>Add action</source>
-        <translation type="unfinished">Add action</translation>
+        <translation>Добавить действие</translation>
     </message>
     <message id="condition_add">
         <source>Add condition</source>
-        <translation type="unfinished">Add condition</translation>
+        <translation>Добавить условие</translation>
     </message>
     <message id="back">
         <source>Back</source>
-        <translation type="unfinished">Back</translation>
+        <translation>Назад</translation>
     </message>
     <message id="menu">
         <source>Menu</source>
-        <translation type="unfinished">Menu</translation>
+        <translation>Меню</translation>
     </message>
     <message id="situation_activate">
         <source>Activate situation</source>
-        <translation type="unfinished">Activate situation</translation>
+        <translation>Активировать ситуацию</translation>
     </message>
     <message id="situation_deactivate">
         <source>Deactivate situation</source>
-        <translation type="unfinished">Deactivate situation</translation>
+        <translation>Деактивировать ситуацию</translation>
     </message>
     <message id="situation_settings">
         <source>Situation settings</source>
-        <translation type="unfinished">Situation settings</translation>
+        <translation>Настройки ситуации</translation>
     </message>
     <message id="situation_add">
         <source>Add situation</source>
-        <translation type="unfinished">Add situation</translation>
+        <translation>Добавить ситуацию</translation>
     </message>
     <message id="welcome1_accessible">
         <source>Welcome to the Situations application!</source>
-        <translation type="unfinished">Welcome to the Situations application!</translation>
+        <translation>Добро пожаловать в приложение Situations!</translation>
     </message>
     <message id="welcome2_accessible">
         <source>This application lets you automate your device behavior by defining Situations, i.e. What happens and When. With Situations you can for example ensure your phone is silent in meetings or at night. Or have your favorite music player open when connecting headphones.</source>
-        <translation type="unfinished">This application lets you automate your device behavior by defining Situations, i.e. What happens and When. With Situations you can for example ensure your phone is silent in meetings or at night. Or have your favorite music player open when connecting headphones.</translation>
+        <translation>Это приложение позволяет автоматизировать поведение устройства с помощью ситуаций — определений того, что и когда происходит. Например, можно отключать звук телефона во время встреч или ночью либо открывать любимый музыкальный проигрыватель при подключении наушников.</translation>
     </message>
     <message id="welcome4_accessible">
         <source>Lets set up some default situations next. You can customize them later to better suit your individual needs.</source>
-        <translation type="unfinished">Lets set up some default situations next. You can customize them later to better suit your individual needs.</translation>
+        <translation>Давайте настроим несколько ситуаций по умолчанию. Позже вы сможете изменить их в соответствии со своими потребностями.</translation>
     </message>
     <message id="welcome5_accessible">
         <source>Choose your defaults</source>
-        <translation type="unfinished">Choose your defaults</translation>
+        <translation>Выберите настройки по умолчанию</translation>
     </message>
     <message id="welcome6_accessible">
         <source>Now you&apos;re all set up! We wish you happy situations!</source>
-        <translation type="unfinished">Now you&apos;re all set up! We wish you happy situations!</translation>
+        <translation>Всё готово! Желаем вам приятного использования Situations!</translation>
     </message>
     <message id="close">
         <source>Close</source>
-        <translation type="unfinished">Close</translation>
+        <translation>Закрыть</translation>
     </message>
     <message id="filter_milliseconds">
         <source>Filter (ms)</source>
-        <translation type="unfinished">Filter (ms)</translation>
+        <translation>Фильтр (мс)</translation>
     </message>
     <message id="note">
         <source>Note!</source>
-        <translation type="unfinished">Note!</translation>
+        <translation>Внимание!</translation>
     </message>
     <message id="exit_description">
         <source>This will exit application UI.</source>
-        <translation type="unfinished">This will exit application UI.</translation>
+        <translation>Это приведёт к закрытию интерфейса приложения.</translation>
     </message>
     <message id="background_service">
         <source>Background service</source>
-        <translation type="unfinished">Background service</translation>
+        <translation>Фоновая служба</translation>
     </message>
     <message id="daemon_install">
         <source>Background service launcher needs to be installed. Please first allow installation of unstrusted software in device settings and then continue. Restart the application or device if needed.</source>
-        <translation type="unfinished">Background service launcher needs to be installed. Please first allow installation of unstrusted software in device settings and then continue. Restart the application or device if needed.</translation>
+        <translation>Необходимо установить средство запуска фоновой службы. Сначала разрешите установку недоверенного ПО в настройках устройства, затем продолжите. При необходимости перезапустите приложение или устройство.</translation>
     </message>
     <message id="daemon_install_warning">
         <source>WARNING: Background service will run with root privileges. Proceed at your own risk!</source>
-        <translation type="unfinished">WARNING: Background service will run with root privileges. Proceed at your own risk!</translation>
+        <translation>ВНИМАНИЕ: фоновая служба будет работать с правами root. Продолжайте на свой страх и риск!</translation>
     </message>
     <message id="startup">
         <source>Startup</source>
-        <translation type="unfinished">Startup</translation>
+        <translation>Запуск</translation>
     </message>
     <message id="execute">
         <source>Execute</source>
-        <translation type="unfinished">Execute</translation>
+        <translation>Выполнить</translation>
     </message>
     <message id="startup_type">
         <source>Type</source>
-        <translation type="unfinished">Type</translation>
+        <translation>Тип</translation>
     </message>
 </context>
 </TS>

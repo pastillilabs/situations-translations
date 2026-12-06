@@ -5,27 +5,27 @@
     <name></name>
     <message id="nfc_name">
         <source>NFC Tag</source>
-        <translation type="unfinished">NFC tag</translation>
+        <translation>NFC етикет</translation>
     </message>
     <message id="nfc_description">
         <source>Use NFC tags to toggle situations</source>
-        <translation type="unfinished">Use NFC tags to toggle situations</translation>
+        <translation>Използване на NFC етикети за превключване на ситуации</translation>
     </message>
     <message id="nfc_no_tag">
         <source>Read NFC tag</source>
-        <translation type="unfinished">Read NFC tag</translation>
+        <translation>Прочитане на NFC етикет</translation>
     </message>
     <message id="nfc_tag_name">
         <source>Name the tag</source>
-        <translation type="unfinished">Name the tag</translation>
+        <translation>Наименуване на етикета</translation>
     </message>
     <message id="nfc_virtual_tag">
         <source>Virtual tag</source>
-        <translation type="unfinished">Virtual tag</translation>
+        <translation>Виртуален етикет</translation>
     </message>
     <message id="nfc_turn_on_nfc">
         <source>Turn on NFC</source>
-        <translation type="unfinished">Turn on NFC</translation>
+        <translation>Включване на NFC</translation>
     </message>
 </context>
 </TS>

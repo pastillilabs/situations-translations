@@ -5,15 +5,15 @@
     <name></name>
     <message id="duration_started">
         <source>Started %1</source>
-        <translation type="unfinished">Started %1</translation>
+        <translation>Стартирано %1</translation>
     </message>
     <message id="duration_name">
         <source>Duration</source>
-        <translation type="unfinished">Duration</translation>
+        <translation>Продължителност</translation>
     </message>
     <message id="duration_description">
         <source>Duration since activation of condition</source>
-        <translation type="unfinished">Duration since activation of condition</translation>
+        <translation>Време от активирането на условието</translation>
     </message>
 </context>
 </TS>

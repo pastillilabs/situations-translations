@@ -5,11 +5,11 @@
     <name></name>
     <message id="privacyswitch_name">
         <source>Privacy Switch</source>
-        <translation type="unfinished">Privacy Switch</translation>
+        <translation>隐私开关</translation>
     </message>
     <message id="privacyswitch_description">
         <source>Detect privacy switch state</source>
-        <translation type="unfinished">Detect privacy switch state</translation>
+        <translation>检测隐私开关状态</translation>
     </message>
 </context>
 </TS>

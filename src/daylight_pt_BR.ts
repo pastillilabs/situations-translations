@@ -5,55 +5,55 @@
     <name></name>
     <message id="daylight_name">
         <source>Daylight</source>
-        <translation type="unfinished">Daylight</translation>
+        <translation>Luz do dia</translation>
     </message>
     <message id="daylight_description">
         <source>Current time is between sunrise and sunset</source>
-        <translation type="unfinished">Current time is between sunrise and sunset</translation>
+        <translation>O horário atual está entre o nascer e o pôr do sol</translation>
     </message>
     <message id="daylight_latitude">
         <source>Latitude: %1</source>
-        <translation type="unfinished">Latitude: %1</translation>
+        <translation>Latitude: %1</translation>
     </message>
     <message id="daylight_longitude">
         <source>Longitude: %1</source>
-        <translation type="unfinished">Longitude: %1</translation>
+        <translation>Longitude: %1</translation>
     </message>
     <message id="daylight_no_sunrise">
         <source>Sun does not rise</source>
-        <translation type="unfinished">Sun does not rise</translation>
+        <translation>O sol não nasce</translation>
     </message>
     <message id="daylight_no_sunset">
         <source>Sun does not set</source>
-        <translation type="unfinished">Sun does not set</translation>
+        <translation>O sol não se põe</translation>
     </message>
     <message id="daylight_location_interval">
         <source>Update interval</source>
-        <translation type="unfinished">Update interval</translation>
+        <translation>Intervalo de atualização</translation>
     </message>
     <message id="daylight_interval_none">
         <source>None</source>
-        <translation type="unfinished">None</translation>
+        <translation>Nenhum</translation>
     </message>
     <message id="daylight_interval_minutes" numerus="yes">
         <source>%n minute(s)</source>
-        <translation type="unfinished">
-            <numerusform>%n minute</numerusform>
-            <numerusform>%n minutes</numerusform>
-            <numerusform>%n minutes</numerusform>
+        <translation>
+            <numerusform>%n minuto</numerusform>
+            <numerusform>%n minutos</numerusform>
+            <numerusform>%n minutos</numerusform>
         </translation>
     </message>
     <message id="daylight_current_location">
         <source>Current location</source>
-        <translation type="unfinished">Current location</translation>
+        <translation>Localização atual</translation>
     </message>
     <message id="daylight_location">
         <source>Location</source>
-        <translation type="unfinished">Location</translation>
+        <translation>Localização</translation>
     </message>
     <message id="daylight_get_current_location">
         <source>Get current</source>
-        <translation type="unfinished">Get current</translation>
+        <translation>Obter localização atual</translation>
     </message>
 </context>
 </TS>

@@ -5,19 +5,19 @@
     <name></name>
     <message id="btscan_name">
         <source>Bluetooth Devices</source>
-        <translation type="unfinished">Bluetooth Devices</translation>
+        <translation>Dispositivos Bluetooth</translation>
     </message>
     <message id="btscan_description">
         <source>Simple nearby Bluetooth device detection</source>
-        <translation type="unfinished">Simple nearby bluetooth device detection</translation>
+        <translation>Detecção simples de dispositivos Bluetooth próximos</translation>
     </message>
     <message id="btscanpro_name">
         <source>Bluetooth Devices Pro</source>
-        <translation type="unfinished">Bluetooth Devices Pro</translation>
+        <translation>Dispositivos Bluetooth Pro</translation>
     </message>
     <message id="btscanpro_description">
         <source>Advanced nearby Bluetooth device detection with address based search and scan interval selection</source>
-        <translation type="unfinished">Advanced nearby Bluetooth device detection with address based search and scan interval selection</translation>
+        <translation>Detecção avançada de dispositivos Bluetooth próximos com busca por endereço e seleção do intervalo de varredura</translation>
     </message>
     <message id="btscan_connection_name">
         <source>Device name</source>
@@ -52,19 +52,19 @@
     </message>
     <message id="btscan_method">
         <source>Method</source>
-        <translation type="unfinished">Method</translation>
+        <translation>Método</translation>
     </message>
     <message id="btscan_method_scanning">
         <source>Scan devices</source>
-        <translation type="unfinished">Scan devices</translation>
+        <translation>Pesquisar dispositivos</translation>
     </message>
     <message id="btscan_method_active">
         <source>Active connection</source>
-        <translation type="unfinished">Active connection</translation>
+        <translation>Conexão ativa</translation>
     </message>
     <message id="btscan_method_any">
         <source>Any connection</source>
-        <translation type="unfinished">Any connection</translation>
+        <translation>Qualquer conexão</translation>
     </message>
 </context>
 </TS>

@@ -5,11 +5,11 @@
     <name></name>
     <message id="watchface_name">
         <source>Watchface</source>
-        <translation type="unfinished">Watchface</translation>
+        <translation>Mostrador do relógio</translation>
     </message>
     <message id="watchface_description">
         <source>Change watchface on your smartwatch. Compatible with Rockpool app.</source>
-        <translation type="unfinished">Change watchface on your smartwatch. Compatible with Rockpool app.</translation>
+        <translation>Altere o mostrador do seu smartwatch. Compatível com o aplicativo Rockpool.</translation>
     </message>
 </context>
 </TS>

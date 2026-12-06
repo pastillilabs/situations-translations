@@ -5,23 +5,23 @@
     <name></name>
     <message id="as_root">
         <source>As root user</source>
-        <translation type="unfinished">As root user</translation>
+        <translation>От имени пользователя root</translation>
     </message>
     <message id="at_end">
         <source>At situation end</source>
-        <translation type="unfinished">At situation end</translation>
+        <translation>В конце ситуации</translation>
     </message>
     <message id="empty">
         <source>Empty</source>
-        <translation type="unfinished">Empty</translation>
+        <translation>Пусто</translation>
     </message>
     <message id="hours">
         <source>Hours</source>
-        <translation type="unfinished">Hours</translation>
+        <translation>Часы</translation>
     </message>
     <message id="minutes">
         <source>Minutes</source>
-        <translation type="unfinished">Minutes</translation>
+        <translation>Минуты</translation>
     </message>
     <message id="on">
         <source>On</source>
@@ -41,7 +41,7 @@
     </message>
     <message id="equals">
         <source>Exactly</source>
-        <translation type="unfinished">Exactly</translation>
+        <translation>Точно</translation>
     </message>
 </context>
 </TS>

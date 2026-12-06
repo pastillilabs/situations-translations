@@ -5,7 +5,7 @@
     <name></name>
     <message id="situation_edit">
         <source>Edit situation</source>
-        <translation type="unfinished">Edit situation</translation>
+        <translation>编辑情景</translation>
     </message>
     <message id="export">
         <source>Export</source>
@@ -102,11 +102,11 @@ Situations 应用会在本地使用收集到的位置信息，并仅用于激活
     </message>
     <message id="permission_query_exact_alarms">
         <source>Situations requires ability to set exact alarms to function correctly.</source>
-        <translation type="unfinished">Situations requires ability to set exact alarms to function correctly.</translation>
+        <translation>Situations 需要设置精确闹钟的权限才能正常运行。</translation>
     </message>
     <message id="permission_query_default_assistant">
         <source>To use this feature, Situations must be selected as the default Assistant application in system settings.</source>
-        <translation type="unfinished">To use this feature, Situations must be selected as the default Assistant application in system settings.</translation>
+        <translation>要使用此功能，必须在系统设置中将 Situations 选为默认助理应用程序。</translation>
     </message>
     <message id="permission_query_can_draw_overlay">
         <source>Please allow Situations to display over other apps.</source>
@@ -114,15 +114,15 @@ Situations 应用会在本地使用收集到的位置信息，并仅用于激活
     </message>
     <message id="permission_query_notification_listener">
         <source>Please allow Situations to monitor notifications.</source>
-        <translation type="unfinished">Please allow Situations to monitor notifications.</translation>
+        <translation>请允许 Situations 监控通知。</translation>
     </message>
     <message id="permission_query_location_services">
         <source>To use this feature, location services must be enabled in system settings.</source>
-        <translation type="unfinished">To use this feature, location services must be enabled in system settings.</translation>
+        <translation>要使用此功能，必须在系统设置中启用位置服务。</translation>
     </message>
     <message id="permission_call_screening_service">
         <source>Please set Situations as a call screening application.</source>
-        <translation type="unfinished">Please set Situations as a call screening application.</translation>
+        <translation>请将 Situations 设置为来电筛选应用程序。</translation>
     </message>
     <message id="category_timelocation">
         <source>Time and Location</source>
@@ -150,7 +150,7 @@ Situations 应用会在本地使用收集到的位置信息，并仅用于激活
     </message>
     <message id="select_icon">
         <source>Select icon</source>
-        <translation type="unfinished">Select icon</translation>
+        <translation>选择图标</translation>
     </message>
     <message id="timeout">
         <source>Timeout</source>
@@ -211,7 +211,7 @@ the app!</source>
     </message>
     <message id="application_locale">
         <source>Locale</source>
-        <translation type="unfinished">Locale</translation>
+        <translation>语言区域</translation>
     </message>
     <message id="settings">
         <source>Settings</source>
@@ -247,11 +247,11 @@ the app!</source>
     </message>
     <message id="clone">
         <source>Clone</source>
-        <translation type="unfinished">Clone</translation>
+        <translation>克隆</translation>
     </message>
     <message id="remove">
         <source>Remove</source>
-        <translation type="unfinished">Remove</translation>
+        <translation>移除</translation>
     </message>
     <message id="situation_home">
         <source>At home</source>
@@ -299,7 +299,7 @@ the app!</source>
     </message>
     <message id="theme_system">
         <source>System</source>
-        <translation type="unfinished">System</translation>
+        <translation>系统</translation>
     </message>
     <message id="theme_light">
         <source>Light</source>
@@ -311,11 +311,11 @@ the app!</source>
     </message>
     <message id="startup_type_boot">
         <source>After boot</source>
-        <translation type="unfinished">After boot</translation>
+        <translation>启动后</translation>
     </message>
     <message id="startup_type_any">
         <source>At any time</source>
-        <translation type="unfinished">At any time</translation>
+        <translation>任何时候</translation>
     </message>
     <message id="default_assistant_description">
         <source>To use this feature, Situations must be selected as the default Assistant application in system settings.</source>
@@ -335,207 +335,207 @@ the app!</source>
     </message>
     <message id="locale_system">
         <source>System</source>
-        <translation type="unfinished">System</translation>
+        <translation>系统</translation>
     </message>
     <message id="plugin_settings">
         <source>%1 Settings</source>
-        <translation type="unfinished">%1 Settings</translation>
+        <translation>%1 设置</translation>
     </message>
     <message id="uninstall_feature">
         <source>Are you sure to uninstall feature: %1?</source>
-        <translation type="unfinished">Are you sure to uninstall feature %1?</translation>
+        <translation>确定要卸载功能：%1 吗？</translation>
     </message>
     <message id="uninstall">
         <source>Uninstall</source>
-        <translation type="unfinished">Uninstall</translation>
+        <translation>卸载</translation>
     </message>
     <message id="remove_situation">
         <source>Are you sure to remove situation: %1?</source>
-        <translation type="unfinished">Are you sure to remove situation: %1?</translation>
+        <translation>确定要移除情景：%1？</translation>
     </message>
     <message id="remove_condition">
         <source>Are you sure to remove condition: %1?</source>
-        <translation type="unfinished">Are you sure to remove condition: %1?</translation>
+        <translation>确定要移除条件：%1？</translation>
     </message>
     <message id="remove_action">
         <source>Are you sure to remove action: %1?</source>
-        <translation type="unfinished">Are you sure to remove action: %1?</translation>
+        <translation>确定要移除操作：%1？</translation>
     </message>
     <message id="name">
         <source>Name</source>
-        <translation type="unfinished">Name</translation>
+        <translation>名称</translation>
     </message>
     <message id="situation_automatic">
         <source>Automatic</source>
-        <translation type="unfinished">Automatic</translation>
+        <translation>自动</translation>
     </message>
     <message id="situation_manual">
         <source>Manual</source>
-        <translation type="unfinished">Manual</translation>
+        <translation>手动</translation>
     </message>
     <message id="situation_timed">
         <source>Timed</source>
-        <translation type="unfinished">Timed</translation>
+        <translation>定时</translation>
     </message>
     <message id="situation_mode">
         <source>Select mode</source>
-        <translation type="unfinished">Select mode</translation>
+        <translation>选择模式</translation>
     </message>
     <message id="permissions_note">
         <source>Some required permissions are not granted:</source>
-        <translation type="unfinished">Some required permissions are not granted:</translation>
+        <translation>以下所需权限尚未授予：</translation>
     </message>
     <message id="situation_clone">
         <source>%1 (Copy)</source>
-        <translation type="unfinished">%1 (Copy)</translation>
+        <translation>%1（副本）</translation>
     </message>
     <message id="done">
         <source>Done</source>
-        <translation type="unfinished">Done</translation>
+        <translation>完成</translation>
     </message>
     <message id="importing">
         <source>Importing</source>
-        <translation type="unfinished">Importing</translation>
+        <translation>正在导入</translation>
     </message>
     <message id="exporting">
         <source>Exporting</source>
-        <translation type="unfinished">Exporting</translation>
+        <translation>正在导出</translation>
     </message>
     <message id="icon">
         <source>Icon</source>
-        <translation type="unfinished">Icon</translation>
+        <translation>图标</translation>
     </message>
     <message id="delay_milliseconds">
         <source>Delay (ms)</source>
-        <translation type="unfinished">Delay (ms)</translation>
+        <translation>延迟（毫秒）</translation>
     </message>
     <message id="clear">
         <source>Clear</source>
-        <translation type="unfinished">Clear</translation>
+        <translation>清除</translation>
     </message>
     <message id="restore">
         <source>Restore</source>
-        <translation type="unfinished">Restore</translation>
+        <translation>恢复</translation>
     </message>
     <message id="icon_number">
         <source>Icon %1</source>
-        <translation type="unfinished">Icon %1</translation>
+        <translation>图标 %1</translation>
     </message>
     <message id="install_plugin">
         <source>Install %1</source>
-        <translation type="unfinished">Install %1</translation>
+        <translation>安装 %1</translation>
     </message>
     <message id="uninstall_plugin">
         <source>Uninstall %1</source>
-        <translation type="unfinished">Uninstall %1</translation>
+        <translation>卸载 %1</translation>
     </message>
     <message id="purchase_plugin_price">
         <source>Purchase %1 %2</source>
-        <translation type="unfinished">Purchase %1 %2</translation>
+        <translation>购买 %1 %2</translation>
     </message>
     <message id="action_stateful">
         <source>Action remembers previous state</source>
-        <translation type="unfinished">Action remembers previous state</translation>
+        <translation>操作会记住之前的状态</translation>
     </message>
     <message id="action_stateless">
         <source>Action runs once</source>
-        <translation type="unfinished">Action runs once</translation>
+        <translation>操作只运行一次</translation>
     </message>
     <message id="plugin_item_number">
         <source>%1 item %2</source>
-        <translation type="unfinished">%1 item %2</translation>
+        <translation>%1 项 %2</translation>
     </message>
     <message id="action_add">
         <source>Add action</source>
-        <translation type="unfinished">Add action</translation>
+        <translation>添加操作</translation>
     </message>
     <message id="condition_add">
         <source>Add condition</source>
-        <translation type="unfinished">Add condition</translation>
+        <translation>添加条件</translation>
     </message>
     <message id="back">
         <source>Back</source>
-        <translation type="unfinished">Back</translation>
+        <translation>返回</translation>
     </message>
     <message id="menu">
         <source>Menu</source>
-        <translation type="unfinished">Menu</translation>
+        <translation>菜单</translation>
     </message>
     <message id="situation_activate">
         <source>Activate situation</source>
-        <translation type="unfinished">Activate situation</translation>
+        <translation>激活情景</translation>
     </message>
     <message id="situation_deactivate">
         <source>Deactivate situation</source>
-        <translation type="unfinished">Deactivate situation</translation>
+        <translation>停用情景</translation>
     </message>
     <message id="situation_settings">
         <source>Situation settings</source>
-        <translation type="unfinished">Situation settings</translation>
+        <translation>情景设置</translation>
     </message>
     <message id="situation_add">
         <source>Add situation</source>
-        <translation type="unfinished">Add situation</translation>
+        <translation>添加情景</translation>
     </message>
     <message id="welcome1_accessible">
         <source>Welcome to the Situations application!</source>
-        <translation type="unfinished">Welcome to the Situations application!</translation>
+        <translation>欢迎使用 Situations 应用！</translation>
     </message>
     <message id="welcome2_accessible">
         <source>This application lets you automate your device behavior by defining Situations, i.e. What happens and When. With Situations you can for example ensure your phone is silent in meetings or at night. Or have your favorite music player open when connecting headphones.</source>
-        <translation type="unfinished">This application lets you automate your device behavior by defining Situations, i.e. What happens and When. With Situations you can for example ensure your phone is silent in meetings or at night. Or have your favorite music player open when connecting headphones.</translation>
+        <translation>此应用程序允许您通过定义情景来自动执行设备操作，即何时发生什么。例如，您可以让手机在会议期间或夜间保持静音，或者在连接耳机时打开喜爱的音乐播放器。</translation>
     </message>
     <message id="welcome4_accessible">
         <source>Lets set up some default situations next. You can customize them later to better suit your individual needs.</source>
-        <translation type="unfinished">Lets set up some default situations next. You can customize them later to better suit your individual needs.</translation>
+        <translation>接下来设置一些默认情景。之后您可以根据个人需求进行自定义。</translation>
     </message>
     <message id="welcome5_accessible">
         <source>Choose your defaults</source>
-        <translation type="unfinished">Choose your defaults</translation>
+        <translation>选择默认设置</translation>
     </message>
     <message id="welcome6_accessible">
         <source>Now you&apos;re all set up! We wish you happy situations!</source>
-        <translation type="unfinished">Now you&apos;re all set up! We wish you happy situations!</translation>
+        <translation>一切设置就绪！祝您愉快地使用 Situations！</translation>
     </message>
     <message id="close">
         <source>Close</source>
-        <translation type="unfinished">Close</translation>
+        <translation>关闭</translation>
     </message>
     <message id="filter_milliseconds">
         <source>Filter (ms)</source>
-        <translation type="unfinished">Filter (ms)</translation>
+        <translation>过滤器（毫秒）</translation>
     </message>
     <message id="note">
         <source>Note!</source>
-        <translation type="unfinished">Note!</translation>
+        <translation>注意！</translation>
     </message>
     <message id="exit_description">
         <source>This will exit application UI.</source>
-        <translation type="unfinished">This will exit application UI.</translation>
+        <translation>这将退出应用程序界面。</translation>
     </message>
     <message id="background_service">
         <source>Background service</source>
-        <translation type="unfinished">Background service</translation>
+        <translation>后台服务</translation>
     </message>
     <message id="daemon_install">
         <source>Background service launcher needs to be installed. Please first allow installation of unstrusted software in device settings and then continue. Restart the application or device if needed.</source>
-        <translation type="unfinished">Background service launcher needs to be installed. Please first allow installation of unstrusted software in device settings and then continue. Restart the application or device if needed.</translation>
+        <translation>需要安装后台服务启动器。请先在设备设置中允许安装不受信任的软件，然后继续。如有需要，请重新启动应用程序或设备。</translation>
     </message>
     <message id="daemon_install_warning">
         <source>WARNING: Background service will run with root privileges. Proceed at your own risk!</source>
-        <translation type="unfinished">WARNING: Background service will run with root privileges. Proceed at your own risk!</translation>
+        <translation>警告：后台服务将以 root 权限运行。继续操作的风险由您自行承担！</translation>
     </message>
     <message id="startup">
         <source>Startup</source>
-        <translation type="unfinished">Startup</translation>
+        <translation>启动</translation>
     </message>
     <message id="execute">
         <source>Execute</source>
-        <translation type="unfinished">Execute</translation>
+        <translation>执行</translation>
     </message>
     <message id="startup_type">
         <source>Type</source>
-        <translation type="unfinished">Type</translation>
+        <translation>类型</translation>
     </message>
 </context>
 </TS>

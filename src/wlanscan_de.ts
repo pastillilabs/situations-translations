@@ -9,7 +9,7 @@
     </message>
     <message id="wlanscan_description">
         <source>Simple search for available WiFi networks</source>
-        <translation type="unfinished">Simple search for available WiFi networks</translation>
+        <translation>Einfache Suche nach verfügbaren WLAN-Netzwerken</translation>
     </message>
     <message id="wlanscanpro_name">
         <source>WiFi Networks Pro</source>
@@ -17,7 +17,7 @@
     </message>
     <message id="wlanscanpro_description">
         <source>Advanced search for available WiFi networks with address based search and scan interval selection</source>
-        <translation type="unfinished">Advanced search for available WiFi networks with address based search and scan interval selection</translation>
+        <translation>Erweiterte Suche nach verfügbaren WLAN-Netzwerken mit adressbasierter Suche und Auswahl des Suchintervalls</translation>
     </message>
     <message id="wlanscan_connection_name">
         <source>Network name</source>
@@ -45,9 +45,9 @@
     </message>
     <message id="wlanscan_interval_minutes" numerus="yes">
         <source>%n minute(s)</source>
-        <translation type="unfinished">
-            <numerusform>%n minute</numerusform>
-            <numerusform>%n minutes</numerusform>
+        <translation>
+            <numerusform>%n Minute</numerusform>
+            <numerusform>%n Minuten</numerusform>
         </translation>
     </message>
     <message id="wlanscan_scan_always">

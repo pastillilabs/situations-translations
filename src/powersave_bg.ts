@@ -5,11 +5,11 @@
     <name></name>
     <message id="powersave_name">
         <source>Battery Saver</source>
-        <translation type="unfinished">Battery Saver</translation>
+        <translation>Пестене на батерията</translation>
     </message>
     <message id="powersave_description">
         <source>Battery Saver setting</source>
-        <translation type="unfinished">Battery Saver setting</translation>
+        <translation>Настройка за пестене на батерията</translation>
     </message>
 </context>
 </TS>

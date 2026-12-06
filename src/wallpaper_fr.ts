@@ -5,11 +5,11 @@
     <name></name>
     <message id="wallpaper_name">
         <source>Wallpaper</source>
-        <translation type="unfinished">Wallpaper</translation>
+        <translation>Fond d’écran</translation>
     </message>
     <message id="wallpaper_description">
         <source>System wallpaper setting</source>
-        <translation type="unfinished">System wallpaper setting</translation>
+        <translation>Réglage du fond d’écran système</translation>
     </message>
 </context>
 </TS>

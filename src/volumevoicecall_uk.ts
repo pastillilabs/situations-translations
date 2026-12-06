@@ -5,11 +5,11 @@
     <name></name>
     <message id="volumevoicecall_name">
         <source>Voice Call Volume</source>
-        <translation type="unfinished">Voice Call Volume</translation>
+        <translation>Гучність голосових викликів</translation>
     </message>
     <message id="volumevoicecall_description">
         <source>Voice call volume setting</source>
-        <translation type="unfinished">Voice call volume setting</translation>
+        <translation>Налаштування гучності голосових викликів</translation>
     </message>
 </context>
 </TS>

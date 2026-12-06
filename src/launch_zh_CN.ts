@@ -9,7 +9,7 @@
     </message>
     <message id="launch_description">
         <source>Open selected application</source>
-        <translation type="unfinished">Open selected application</translation>
+        <translation>打开所选应用程序</translation>
     </message>
     <message id="launch_select_application">
         <source>Select application</source>

@@ -5,35 +5,35 @@
     <name></name>
     <message id="orientation_topup">
         <source>Top up</source>
-        <translation type="unfinished">Top up</translation>
+        <translation>顶部朝上</translation>
     </message>
     <message id="orientation_topdown">
         <source>Top down</source>
-        <translation type="unfinished">Top down</translation>
+        <translation>顶部朝下</translation>
     </message>
     <message id="orientation_leftup">
         <source>Left up</source>
-        <translation type="unfinished">Left up</translation>
+        <translation>左侧朝上</translation>
     </message>
     <message id="orientation_rightup">
         <source>Right up</source>
-        <translation type="unfinished">Right up</translation>
+        <translation>右侧朝上</translation>
     </message>
     <message id="orientation_facup">
         <source>Face up</source>
-        <translation type="unfinished">Face up</translation>
+        <translation>正面朝上</translation>
     </message>
     <message id="orientation_facdown">
         <source>Face down</source>
-        <translation type="unfinished">Face down</translation>
+        <translation>正面朝下</translation>
     </message>
     <message id="orientation_name">
         <source>Orientation</source>
-        <translation type="unfinished">Orientation</translation>
+        <translation>方向</translation>
     </message>
     <message id="orientation_description">
         <source>Device orientation</source>
-        <translation type="unfinished">Device orientation</translation>
+        <translation>设备方向</translation>
     </message>
 </context>
 </TS>

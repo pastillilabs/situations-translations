@@ -9,11 +9,11 @@
     </message>
     <message id="current_description">
         <source>Currently active situation</source>
-        <translation type="unfinished">Currently active situation</translation>
+        <translation>Obecnie aktywna sytuacja</translation>
     </message>
     <message id="current_invalid_situation">
         <source>Invalid situation</source>
-        <translation type="unfinished">Invalid situation</translation>
+        <translation>Nieprawidłowa sytuacja</translation>
     </message>
 </context>
 </TS>

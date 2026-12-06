@@ -9,7 +9,7 @@
     </message>
     <message id="cell_description">
         <source>Simple mobile network cell detection</source>
-        <translation type="unfinished">Simple mobile network cell detection</translation>
+        <translation>Простое определение соты мобильной сети</translation>
     </message>
     <message id="cell_area_name">
         <source>Area name</source>
@@ -17,10 +17,10 @@
     </message>
     <message id="cell_count" numerus="yes">
         <source>%n cell(s)</source>
-        <translation type="unfinished">
-            <numerusform>%n Сот</numerusform>
-            <numerusform>%n Сот</numerusform>
-            <numerusform>%n Сот</numerusform>
+        <translation>
+            <numerusform>%n ячейка</numerusform>
+            <numerusform>%n ячейки</numerusform>
+            <numerusform>%n ячеек</numerusform>
         </translation>
     </message>
     <message id="cell_record">

@@ -5,11 +5,11 @@
     <name></name>
     <message id="appsupport_name">
         <source>AppSupport State</source>
-        <translation type="unfinished">AppSupport State</translation>
+        <translation>Stan AppSupport</translation>
     </message>
     <message id="appsupport_description">
         <source>AppSupport state setting</source>
-        <translation type="unfinished">AppSupport State setting</translation>
+        <translation>Ustawienie stanu AppSupport</translation>
     </message>
 </context>
 </TS>

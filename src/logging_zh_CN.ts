@@ -25,15 +25,15 @@
     </message>
     <message id="filename">
         <source>Filename</source>
-        <translation type="unfinished">Filename</translation>
+        <translation>文件名</translation>
     </message>
     <message id="clear_log_query">
         <source>Are you sure you want to clear log?</source>
-        <translation type="unfinished">Are you sure you want to clear log?</translation>
+        <translation>确定要清除日志吗？</translation>
     </message>
     <message id="copy_to_clipboard_done">
         <source>Copy to clipboard done</source>
-        <translation type="unfinished">Copy to clipboard done</translation>
+        <translation>已复制到剪贴板</translation>
     </message>
 </context>
 </TS>

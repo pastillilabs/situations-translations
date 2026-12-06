@@ -9,7 +9,7 @@
     </message>
     <message id="cell_description">
         <source>Simple mobile network cell detection</source>
-        <translation type="unfinished">Simple mobile network cell detection</translation>
+        <translation>Détection simple des cellules du réseau mobile</translation>
     </message>
     <message id="cell_area_name">
         <source>Area name</source>
@@ -17,9 +17,9 @@
     </message>
     <message id="cell_count" numerus="yes">
         <source>%n cell(s)</source>
-        <translation type="unfinished">
-            <numerusform>%n Cellules</numerusform>
-            <numerusform>%n Cellules</numerusform>
+        <translation>
+            <numerusform>%n cellule</numerusform>
+            <numerusform>%n cellules</numerusform>
         </translation>
     </message>
     <message id="cell_record">

@@ -33,11 +33,11 @@
     </message>
     <message id="activity_confidence">
         <source>Confidence: %1%</source>
-        <translation type="unfinished">Confidence: %1%</translation>
+        <translation>Konfidenz: %1%</translation>
     </message>
     <message id="activity_interval">
         <source>Interval: %1s</source>
-        <translation type="unfinished">Interval: %1s</translation>
+        <translation>Intervall: %1s</translation>
     </message>
 </context>
 </TS>

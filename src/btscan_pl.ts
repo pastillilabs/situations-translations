@@ -9,7 +9,7 @@
     </message>
     <message id="btscan_description">
         <source>Simple nearby Bluetooth device detection</source>
-        <translation type="unfinished">Simple nearby bluetooth device detection</translation>
+        <translation>Proste wykrywanie pobliskich urządzeń Bluetooth</translation>
     </message>
     <message id="btscanpro_name">
         <source>Bluetooth Devices Pro</source>
@@ -17,7 +17,7 @@
     </message>
     <message id="btscanpro_description">
         <source>Advanced nearby Bluetooth device detection with address based search and scan interval selection</source>
-        <translation type="unfinished">Advanced nearby Bluetooth device detection with address based search and scan interval selection</translation>
+        <translation>Zaawansowane wykrywanie pobliskich urządzeń Bluetooth z wyszukiwaniem według adresu i wyborem interwału skanowania</translation>
     </message>
     <message id="btscan_connection_name">
         <source>Device name</source>

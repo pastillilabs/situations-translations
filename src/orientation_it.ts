@@ -5,35 +5,35 @@
     <name></name>
     <message id="orientation_topup">
         <source>Top up</source>
-        <translation type="unfinished">Top up</translation>
+        <translation>Parte superiore in alto</translation>
     </message>
     <message id="orientation_topdown">
         <source>Top down</source>
-        <translation type="unfinished">Top down</translation>
+        <translation>Parte superiore in basso</translation>
     </message>
     <message id="orientation_leftup">
         <source>Left up</source>
-        <translation type="unfinished">Left up</translation>
+        <translation>Lato sinistro in alto</translation>
     </message>
     <message id="orientation_rightup">
         <source>Right up</source>
-        <translation type="unfinished">Right up</translation>
+        <translation>Lato destro in alto</translation>
     </message>
     <message id="orientation_facup">
         <source>Face up</source>
-        <translation type="unfinished">Face up</translation>
+        <translation>Schermo rivolto verso l’alto</translation>
     </message>
     <message id="orientation_facdown">
         <source>Face down</source>
-        <translation type="unfinished">Face down</translation>
+        <translation>Schermo rivolto verso il basso</translation>
     </message>
     <message id="orientation_name">
         <source>Orientation</source>
-        <translation type="unfinished">Orientation</translation>
+        <translation>Orientamento</translation>
     </message>
     <message id="orientation_description">
         <source>Device orientation</source>
-        <translation type="unfinished">Device orientation</translation>
+        <translation>Orientamento del dispositivo</translation>
     </message>
 </context>
 </TS>

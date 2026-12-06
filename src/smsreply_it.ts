@@ -25,7 +25,7 @@ Inviato automaticamente tramite Situations</translation>
     </message>
     <message id="smsreply_sms_also">
         <source>Reply to SMS messages also</source>
-        <translation type="unfinished">Reply to SMS messages also</translation>
+        <translation>Rispondi anche ai messaggi SMS</translation>
     </message>
 </context>
 </TS>

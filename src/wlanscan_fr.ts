@@ -5,19 +5,19 @@
     <name></name>
     <message id="wlanscan_name">
         <source>WiFi Networks</source>
-        <translation type="unfinished">WiFi Networks</translation>
+        <translation>Réseaux Wi-Fi</translation>
     </message>
     <message id="wlanscan_description">
         <source>Simple search for available WiFi networks</source>
-        <translation type="unfinished">Simple search for available WiFi networks</translation>
+        <translation>Recherche simple des réseaux Wi-Fi disponibles</translation>
     </message>
     <message id="wlanscanpro_name">
         <source>WiFi Networks Pro</source>
-        <translation type="unfinished">WiFi Networks Pro</translation>
+        <translation>Réseaux Wi-Fi Pro</translation>
     </message>
     <message id="wlanscanpro_description">
         <source>Advanced search for available WiFi networks with address based search and scan interval selection</source>
-        <translation type="unfinished">Advanced search for available WiFi networks with address based search and scan interval selection</translation>
+        <translation>Recherche avancée des réseaux Wi-Fi disponibles avec recherche par adresse et sélection de l’intervalle de balayage</translation>
     </message>
     <message id="wlanscan_connection_name">
         <source>Network name</source>
@@ -41,11 +41,11 @@
     </message>
     <message id="wlanscan_interval">
         <source>Scan interval</source>
-        <translation type="unfinished">Scan interval</translation>
+        <translation>Intervalle de balayage</translation>
     </message>
     <message id="wlanscan_interval_minutes" numerus="yes">
         <source>%n minute(s)</source>
-        <translation type="unfinished">
+        <translation>
             <numerusform>%n minute</numerusform>
             <numerusform>%n minutes</numerusform>
         </translation>
@@ -53,24 +53,24 @@
     <message id="wlanscan_scan_always">
         <source>Scan always
 (also when WiFi is off)</source>
-        <translation type="unfinished">Scan always
-(also when WiFi is off)</translation>
+        <translation>Toujours rechercher
+(même lorsque le Wi-Fi est désactivé)</translation>
     </message>
     <message id="wlanscan_method">
         <source>Method</source>
-        <translation type="unfinished">Method</translation>
+        <translation>Méthode</translation>
     </message>
     <message id="wlanscan_method_scanning">
         <source>Scan networks</source>
-        <translation type="unfinished">Scan networks</translation>
+        <translation>Rechercher les réseaux</translation>
     </message>
     <message id="wlanscan_method_active">
         <source>Active connection</source>
-        <translation type="unfinished">Active connection</translation>
+        <translation>Connexion active</translation>
     </message>
     <message id="wlanscan_method_any">
         <source>Any connection</source>
-        <translation type="unfinished">Any connection</translation>
+        <translation>Toute connexion</translation>
     </message>
 </context>
 </TS>

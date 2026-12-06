@@ -25,15 +25,15 @@
     </message>
     <message id="filename">
         <source>Filename</source>
-        <translation type="unfinished">Filename</translation>
+        <translation>Dateiname</translation>
     </message>
     <message id="clear_log_query">
         <source>Are you sure you want to clear log?</source>
-        <translation type="unfinished">Are you sure you want to clear log?</translation>
+        <translation>Möchtest du das Protokoll wirklich löschen?</translation>
     </message>
     <message id="copy_to_clipboard_done">
         <source>Copy to clipboard done</source>
-        <translation type="unfinished">opy to clipboard done</translation>
+        <translation>In die Zwischenablage kopiert</translation>
     </message>
 </context>
 </TS>

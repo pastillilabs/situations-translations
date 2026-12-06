@@ -5,11 +5,11 @@
     <name></name>
     <message id="missedsms_name">
         <source>Unread SMS Messages</source>
-        <translation type="unfinished">Unread SMS Messages</translation>
+        <translation>Nieprzeczytane wiadomości SMS</translation>
     </message>
     <message id="missedsms_description">
         <source>There are unread SMS messages</source>
-        <translation type="unfinished">There are unread SMS messages</translation>
+        <translation>Są nieprzeczytane wiadomości SMS</translation>
     </message>
 </context>
 </TS>

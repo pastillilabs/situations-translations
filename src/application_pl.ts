@@ -5,24 +5,24 @@
     <name></name>
     <message id="situation_edit">
         <source>Edit situation</source>
-        <translation type="unfinished">Edit situation</translation>
+        <translation>Edytuj sytuację</translation>
     </message>
     <message id="export">
         <source>Export</source>
-        <translation type="unfinished">Export</translation>
+        <translation>Eksportuj</translation>
     </message>
     <message id="export_to">
         <source>Export to file</source>
         <oldsource>Export to file:</oldsource>
-        <translation type="unfinished">Export to file:</translation>
+        <translation>Eksportuj do pliku</translation>
     </message>
     <message id="export_warning">
         <source>Existing file will be overwritten!</source>
-        <translation type="unfinished">Existing file will be overwritten!</translation>
+        <translation>Istniejący plik zostanie nadpisany!</translation>
     </message>
     <message id="import">
         <source>Import</source>
-        <translation type="unfinished">Import</translation>
+        <translation>Importuj</translation>
     </message>
     <message id="import_from">
         <source>Import from file</source>
@@ -30,229 +30,229 @@
     </message>
     <message id="import_warning">
         <source>Current application data will be overwritten! Internet connection may be required for successful import!</source>
-        <translation type="unfinished">Current application data will be overwritten! Internet connection may be required for successful import</translation>
+        <translation>Bieżące dane aplikacji zostaną zastąpione! Do pomyślnego importu może być wymagane połączenie z Internetem!</translation>
     </message>
     <message id="situation_new">
         <source>Create new situation</source>
-        <translation type="unfinished">Create new situation</translation>
+        <translation>Utwórz nową sytuację</translation>
     </message>
     <message id="situation_name_new">
         <source>New Situation</source>
-        <translation type="unfinished">New Situation</translation>
+        <translation>Nowa sytuacja</translation>
     </message>
     <message id="setting_purpose">
         <source>Purpose</source>
-        <translation type="unfinished">Purpose</translation>
+        <translation>Cel</translation>
     </message>
     <message id="purpose_empty">
         <source>Empty</source>
-        <translation type="unfinished">Empty</translation>
+        <translation>Pusty</translation>
     </message>
     <message id="purpose_silent">
         <source>Silent</source>
-        <translation type="unfinished">Silent</translation>
+        <translation>Cichy</translation>
     </message>
     <message id="purpose_discreet">
         <source>Discreet</source>
-        <translation type="unfinished">Discreet</translation>
+        <translation>Dyskretny</translation>
     </message>
     <message id="purpose_loud">
         <source>Loud</source>
-        <translation type="unfinished">Loud</translation>
+        <translation>Głośny</translation>
     </message>
     <message id="purpose_powersave">
         <source>Powersave</source>
-        <translation type="unfinished">Powersave</translation>
+        <translation>Oszczędzanie energii</translation>
     </message>
     <message id="purpose_connectivity">
         <source>Connectivity</source>
-        <translation type="unfinished">Connectivity</translation>
+        <translation>Łączność</translation>
     </message>
     <message id="purpose_offline">
         <source>Offline</source>
-        <translation type="unfinished">Offline</translation>
+        <translation>Offline</translation>
     </message>
     <message id="permission_query">
         <source>Situations requires some permissions to function correctly.</source>
-        <translation type="unfinished">Situations requires some permissions to function correctly.</translation>
+        <translation>Situations wymaga niektórych uprawnień do prawidłowego działania.</translation>
     </message>
     <message id="permission_query_background_location">
         <source>To be able to activate situations based on location information such as GPS, WiFi, Bluetooth or Network Cells, please allow Situations app to locate the device all of the time.
 
 Situations app uses the gathered location information locally and only to activate user defined situations.</source>
-        <translation type="unfinished">To be able to activate situations based on location information such as GPS, WiFi, Bluetooth or Network Cells, please allow Situations app to locate the device all of the time.
+        <translation>Aby móc aktywować sytuacje na podstawie informacji o lokalizacji, takich jak GPS, Wi-Fi, Bluetooth lub komórki sieci, zezwól aplikacji Situations na stały dostęp do lokalizacji urządzenia.
 
-Situations app uses the gathered location information locally and only to activate user defined situations.</translation>
+Aplikacja Situations wykorzystuje zebrane informacje o lokalizacji lokalnie i wyłącznie do aktywowania sytuacji zdefiniowanych przez użytkownika.</translation>
     </message>
     <message id="permission_query_do_not_disturb">
         <source>Please allow Situations to access Do Not Disturb mode.</source>
-        <translation type="unfinished">Please allow Situations to access Do Not Disturb mode.</translation>
+        <translation>Zezwól aplikacji Situations na dostęp do trybu Nie przeszkadzać.</translation>
     </message>
     <message id="permission_query_system_settings">
         <source>Please allow Situations to modify system settings.</source>
-        <translation type="unfinished">Please allow Situations to modify system settings.</translation>
+        <translation>Zezwól aplikacji Situations na modyfikowanie ustawień systemowych.</translation>
     </message>
     <message id="permission_query_battery_optimization">
         <source>To ensure smooth operation in background, please disable battery optimization for Situations.</source>
-        <translation type="unfinished">To ensure smooth operation in background, please disable battery optimization for Situations.</translation>
+        <translation>Aby zapewnić płynne działanie w tle, wyłącz optymalizację baterii dla aplikacji Situations.</translation>
     </message>
     <message id="permission_query_auto_revoke">
         <source>To ensure smooth operation in background, please disable auto revoking permissions for Situations.</source>
-        <translation type="unfinished">To ensure smooth operation in background, please disable auto revoking permissions for Situations.</translation>
+        <translation>Aby zapewnić płynne działanie w tle, wyłącz automatyczne cofanie uprawnień dla aplikacji Situations.</translation>
     </message>
     <message id="permission_query_exact_alarms">
         <source>Situations requires ability to set exact alarms to function correctly.</source>
-        <translation type="unfinished">Situations requires ability to set exact alarms to function correctly.</translation>
+        <translation>Situations wymaga możliwości ustawiania dokładnych alarmów, aby działać poprawnie.</translation>
     </message>
     <message id="permission_query_default_assistant">
         <source>To use this feature, Situations must be selected as the default Assistant application in system settings.</source>
-        <translation type="unfinished">To use this feature, Situations must be selected as the default Assistant application in system settings.</translation>
+        <translation>Aby użyć tej funkcji, Situations musi być wybrana jako domyślna aplikacja Asystent w ustawieniach systemowych.</translation>
     </message>
     <message id="permission_query_can_draw_overlay">
         <source>Please allow Situations to display over other apps.</source>
-        <translation type="unfinished">Please allow Situations to display over other apps.</translation>
+        <translation>Zezwól aplikacji Situations wyświetlać się nad innymi aplikacjami.</translation>
     </message>
     <message id="permission_query_notification_listener">
         <source>Please allow Situations to monitor notifications.</source>
-        <translation type="unfinished">Please allow Situations to monitor notifications.</translation>
+        <translation>Zezwól aplikacji Situations monitorować powiadomienia.</translation>
     </message>
     <message id="permission_query_location_services">
         <source>To use this feature, location services must be enabled in system settings.</source>
-        <translation type="unfinished">To use this feature, location services must be enabled in system settings.</translation>
+        <translation>Aby użyć tej funkcji, usługi lokalizacji muszą być włączone w ustawieniach systemowych.</translation>
     </message>
     <message id="permission_call_screening_service">
         <source>Please set Situations as a call screening application.</source>
-        <translation type="unfinished">Please set Situations as a call screening application.</translation>
+        <translation>Ustaw Situations jako aplikację do filtrowania połączeń.</translation>
     </message>
     <message id="category_timelocation">
         <source>Time and Location</source>
-        <translation type="unfinished">Time and Location</translation>
+        <translation>Czas i lokalizacja</translation>
     </message>
     <message id="category_device">
         <source>Device</source>
-        <translation type="unfinished">Device</translation>
+        <translation>Urządzenie</translation>
     </message>
     <message id="category_connectivity">
         <source>Connectivity</source>
-        <translation type="unfinished">Connectivity</translation>
+        <translation>Łączność</translation>
     </message>
     <message id="category_communications">
         <source>Communications</source>
-        <translation type="unfinished">Communications</translation>
+        <translation>Komunikacja</translation>
     </message>
     <message id="category_ui">
         <source>User Interface</source>
-        <translation type="unfinished">User Interface</translation>
+        <translation>Interfejs użytkownika</translation>
     </message>
     <message id="category_action">
         <source>Action</source>
-        <translation type="unfinished">Action</translation>
+        <translation>Akcja</translation>
     </message>
     <message id="select_icon">
         <source>Select icon</source>
-        <translation type="unfinished">Select icon</translation>
+        <translation>Wybierz ikonę</translation>
     </message>
     <message id="timeout">
         <source>Timeout</source>
-        <translation type="unfinished">Timeout</translation>
+        <translation>Limit czasu</translation>
     </message>
     <message id="tab_actions">
         <source>What</source>
-        <translation type="unfinished">What</translation>
+        <translation>Co</translation>
     </message>
     <message id="and">
         <source>AND</source>
-        <translation type="unfinished">AND</translation>
+        <translation>I</translation>
     </message>
     <message id="or">
         <source>OR</source>
-        <translation type="unfinished">OR</translation>
+        <translation>LUB</translation>
     </message>
     <message id="tab_conditions">
         <source>When</source>
-        <translation type="unfinished">When</translation>
+        <translation>Kiedy</translation>
     </message>
     <message id="about">
         <source>About</source>
-        <translation type="unfinished">About</translation>
+        <translation>Informacje</translation>
     </message>
     <message id="eula">
         <source>End user license agreement</source>
-        <translation type="unfinished">End user license agreement</translation>
+        <translation>Umowa licencyjna użytkownika końcowego</translation>
     </message>
     <message id="privacy_policy">
         <source>Privacy policy</source>
-        <translation type="unfinished">Privacy policy</translation>
+        <translation>Polityka prywatności</translation>
     </message>
     <message id="third_party_licenses">
         <source>3rd party licenses</source>
-        <translation type="unfinished">3rd party licenses</translation>
+        <translation>Licencje stron trzecich</translation>
     </message>
     <message id="translations">
         <source>Translations</source>
-        <translation type="unfinished">Translations</translation>
+        <translation>Tłumaczenia</translation>
     </message>
     <message id="rate_app">
         <source>Please rate
 the app!</source>
-        <translation type="unfinished">Please rate
-        the app!</translation>
+        <translation>Oceń
+aplikację!</translation>
     </message>
     <message id="donate">
         <source>Please donate!</source>
-        <translation type="unfinished">Please donate!</translation>
+        <translation>Przekaż darowiznę!</translation>
     </message>
     <message id="features">
         <source>Features</source>
-        <translation type="unfinished">Features</translation>
+        <translation>Funkcje</translation>
     </message>
     <message id="situations_update_hint">
         <source>Please update the application first!</source>
-        <translation type="unfinished">Please update the application first!</translation>
+        <translation>Najpierw zaktualizuj aplikację!</translation>
     </message>
     <message id="application_locale">
         <source>Locale</source>
-        <translation type="unfinished">Locale</translation>
+        <translation>Język</translation>
     </message>
     <message id="settings">
         <source>Settings</source>
-        <translation type="unfinished">Settings</translation>
+        <translation>Ustawienia</translation>
     </message>
     <message id="help">
         <source>Help</source>
-        <translation type="unfinished">Help</translation>
+        <translation>Pomoc</translation>
     </message>
     <message id="situations_empty_hint">
         <source>Start by adding your first situation</source>
-        <translation type="unfinished">Start by adding your first situation</translation>
+        <translation>Zacznij od dodania pierwszej sytuacji</translation>
     </message>
     <message id="disabled_note">
         <source>Application is disabled. Enable?</source>
-        <translation type="unfinished">Application is disabled. Enable?</translation>
+        <translation>Aplikacja jest wyłączona. Włączyć ją?</translation>
     </message>
     <message id="application_state">
         <source>Application active</source>
-        <translation type="unfinished">Application active</translation>
+        <translation>Aplikacja aktywna</translation>
     </message>
     <message id="application_notifications">
         <source>Notifications</source>
-        <translation type="unfinished">Notifications</translation>
+        <translation>Powiadomienia</translation>
     </message>
     <message id="application_theme">
         <source>Theme</source>
-        <translation type="unfinished">Theme</translation>
+        <translation>Motyw</translation>
     </message>
     <message id="application_data">
         <source>Application data</source>
-        <translation type="unfinished">Application data</translation>
+        <translation>Dane aplikacji</translation>
     </message>
     <message id="clone">
         <source>Clone</source>
-        <translation type="unfinished">Clone</translation>
+        <translation>Klonuj</translation>
     </message>
     <message id="remove">
         <source>Remove</source>
-        <translation type="unfinished">Remove</translation>
+        <translation>Usuń</translation>
     </message>
     <message id="situation_home">
         <source>At home</source>
@@ -292,7 +292,7 @@ the app!</source>
     </message>
     <message id="ok">
         <source>Ok</source>
-        <translation type="unfinished">Ok</translation>
+        <translation>OK</translation>
     </message>
     <message id="welcome6">
         <source>Now you&apos;re all set up!&lt;br&gt;&lt;br&gt;We wish you happy situations :)</source>
@@ -300,243 +300,243 @@ the app!</source>
     </message>
     <message id="theme_system">
         <source>System</source>
-        <translation type="unfinished">System</translation>
+        <translation>System</translation>
     </message>
     <message id="theme_light">
         <source>Light</source>
-        <translation type="unfinished">Light</translation>
+        <translation>Jasny</translation>
     </message>
     <message id="theme_dark">
         <source>Dark</source>
-        <translation type="unfinished">Dark</translation>
+        <translation>Ciemny</translation>
     </message>
     <message id="startup_type_boot">
         <source>After boot</source>
-        <translation type="unfinished">After boot</translation>
+        <translation>Po uruchomieniu</translation>
     </message>
     <message id="startup_type_any">
         <source>At any time</source>
-        <translation type="unfinished">At any time</translation>
+        <translation>W dowolnym momencie</translation>
     </message>
     <message id="default_assistant_description">
         <source>To use this feature, Situations must be selected as the default Assistant application in system settings.</source>
-        <translation type="unfinished">To use this feature, Situations must be selected as the default Assistant application in system settings.</translation>
+        <translation>Aby użyć tej funkcji, Situations musi być wybrana jako domyślna aplikacja Asystent w ustawieniach systemowych.</translation>
     </message>
     <message id="location_services_description">
         <source>To use this feature, location services must be enabled in system settings.</source>
-        <translation type="unfinished">To use this feature, location services must be enabled in system settings.</translation>
+        <translation>Aby użyć tej funkcji, usługi lokalizacji muszą być włączone w ustawieniach systemowych.</translation>
     </message>
     <message id="plugins_name">
         <source>Get all plugins!!</source>
-        <translation type="unfinished">Get all plugins!!</translation>
+        <translation>Pobierz wszystkie wtyczki!!</translation>
     </message>
     <message id="plugins_description">
         <source>***</source>
-        <translation type="unfinished">***</translation>
+        <translation>***</translation>
     </message>
     <message id="locale_system">
         <source>System</source>
-        <translation type="unfinished">System</translation>
+        <translation>System</translation>
     </message>
     <message id="plugin_settings">
         <source>%1 Settings</source>
-        <translation type="unfinished">%1 Settings</translation>
+        <translation>Ustawienia %1</translation>
     </message>
     <message id="uninstall_feature">
         <source>Are you sure to uninstall feature: %1?</source>
-        <translation type="unfinished">Are you sure to uninstall feature %1?</translation>
+        <translation>Czy na pewno odinstalować funkcję: %1?</translation>
     </message>
     <message id="uninstall">
         <source>Uninstall</source>
-        <translation type="unfinished">Uninstall</translation>
+        <translation>Odinstaluj</translation>
     </message>
     <message id="remove_situation">
         <source>Are you sure to remove situation: %1?</source>
-        <translation type="unfinished">Are you sure to remove situation: %1?</translation>
+        <translation>Czy na pewno usunąć sytuację: %1?</translation>
     </message>
     <message id="remove_condition">
         <source>Are you sure to remove condition: %1?</source>
-        <translation type="unfinished">Are you sure to remove condition: %1?</translation>
+        <translation>Czy na pewno usunąć warunek: %1?</translation>
     </message>
     <message id="remove_action">
         <source>Are you sure to remove action: %1?</source>
-        <translation type="unfinished">Are you sure to remove action: %1?</translation>
+        <translation>Czy na pewno usunąć akcję: %1?</translation>
     </message>
     <message id="name">
         <source>Name</source>
-        <translation type="unfinished">Name</translation>
+        <translation>Nazwa</translation>
     </message>
     <message id="situation_automatic">
         <source>Automatic</source>
-        <translation type="unfinished">Automatic</translation>
+        <translation>Automatyczny</translation>
     </message>
     <message id="situation_manual">
         <source>Manual</source>
-        <translation type="unfinished">Manual</translation>
+        <translation>Ręczny</translation>
     </message>
     <message id="situation_timed">
         <source>Timed</source>
-        <translation type="unfinished">Timed</translation>
+        <translation>Czasowy</translation>
     </message>
     <message id="situation_mode">
         <source>Select mode</source>
-        <translation type="unfinished">Select mode</translation>
+        <translation>Wybierz tryb</translation>
     </message>
     <message id="permissions_note">
         <source>Some required permissions are not granted:</source>
-        <translation type="unfinished">Some required permissions are not granted:</translation>
+        <translation>Nie przyznano niektórych wymaganych uprawnień:</translation>
     </message>
     <message id="situation_clone">
         <source>%1 (Copy)</source>
-        <translation type="unfinished">%1 (Copy)</translation>
+        <translation>%1 (kopia)</translation>
     </message>
     <message id="done">
         <source>Done</source>
-        <translation type="unfinished">Done</translation>
+        <translation>Gotowe</translation>
     </message>
     <message id="importing">
         <source>Importing</source>
-        <translation type="unfinished">Importing</translation>
+        <translation>Importowanie</translation>
     </message>
     <message id="exporting">
         <source>Exporting</source>
-        <translation type="unfinished">Exporting</translation>
+        <translation>Eksportowanie</translation>
     </message>
     <message id="icon">
         <source>Icon</source>
-        <translation type="unfinished">Icon</translation>
+        <translation>Ikona</translation>
     </message>
     <message id="delay_milliseconds">
         <source>Delay (ms)</source>
-        <translation type="unfinished">Delay (ms)</translation>
+        <translation>Opóźnienie (ms)</translation>
     </message>
     <message id="clear">
         <source>Clear</source>
-        <translation type="unfinished">Clear</translation>
+        <translation>Wyczyść</translation>
     </message>
     <message id="restore">
         <source>Restore</source>
-        <translation type="unfinished">Restore</translation>
+        <translation>Przywróć</translation>
     </message>
     <message id="icon_number">
         <source>Icon %1</source>
-        <translation type="unfinished">Icon %1</translation>
+        <translation>Ikona %1</translation>
     </message>
     <message id="install_plugin">
         <source>Install %1</source>
-        <translation type="unfinished">Install %1</translation>
+        <translation>Zainstaluj %1</translation>
     </message>
     <message id="uninstall_plugin">
         <source>Uninstall %1</source>
-        <translation type="unfinished">Uninstall %1</translation>
+        <translation>Odinstaluj %1</translation>
     </message>
     <message id="purchase_plugin_price">
         <source>Purchase %1 %2</source>
-        <translation type="unfinished">Purchase %1 %2</translation>
+        <translation>Kup %1 %2</translation>
     </message>
     <message id="action_stateful">
         <source>Action remembers previous state</source>
-        <translation type="unfinished">Action remembers previous state</translation>
+        <translation>Akcja zapamiętuje poprzedni stan</translation>
     </message>
     <message id="action_stateless">
         <source>Action runs once</source>
-        <translation type="unfinished">Action runs once</translation>
+        <translation>Akcja uruchamia się raz</translation>
     </message>
     <message id="plugin_item_number">
         <source>%1 item %2</source>
-        <translation type="unfinished">%1 item %2</translation>
+        <translation>%1 element %2</translation>
     </message>
     <message id="action_add">
         <source>Add action</source>
-        <translation type="unfinished">Add action</translation>
+        <translation>Dodaj akcję</translation>
     </message>
     <message id="condition_add">
         <source>Add condition</source>
-        <translation type="unfinished">Add condition</translation>
+        <translation>Dodaj warunek</translation>
     </message>
     <message id="back">
         <source>Back</source>
-        <translation type="unfinished">Back</translation>
+        <translation>Wstecz</translation>
     </message>
     <message id="menu">
         <source>Menu</source>
-        <translation type="unfinished">Menu</translation>
+        <translation>Menu</translation>
     </message>
     <message id="situation_activate">
         <source>Activate situation</source>
-        <translation type="unfinished">Activate situation</translation>
+        <translation>Aktywuj sytuację</translation>
     </message>
     <message id="situation_deactivate">
         <source>Deactivate situation</source>
-        <translation type="unfinished">Deactivate situation</translation>
+        <translation>Dezaktywuj sytuację</translation>
     </message>
     <message id="situation_settings">
         <source>Situation settings</source>
-        <translation type="unfinished">Situation settings</translation>
+        <translation>Ustawienia sytuacji</translation>
     </message>
     <message id="situation_add">
         <source>Add situation</source>
-        <translation type="unfinished">Add situation</translation>
+        <translation>Dodaj sytuację</translation>
     </message>
     <message id="welcome1_accessible">
         <source>Welcome to the Situations application!</source>
-        <translation type="unfinished">Welcome to the Situations application!</translation>
+        <translation>Witamy w aplikacji Situations!</translation>
     </message>
     <message id="welcome2_accessible">
         <source>This application lets you automate your device behavior by defining Situations, i.e. What happens and When. With Situations you can for example ensure your phone is silent in meetings or at night. Or have your favorite music player open when connecting headphones.</source>
-        <translation type="unfinished">This application lets you automate your device behavior by defining Situations, i.e. What happens and When. With Situations you can for example ensure your phone is silent in meetings or at night. Or have your favorite music player open when connecting headphones.</translation>
+        <translation>Ta aplikacja pozwala automatyzować działanie urządzenia przez definiowanie sytuacji, czyli tego, co i kiedy ma się wydarzyć. Możesz na przykład wyciszać telefon podczas spotkań lub w nocy albo otwierać ulubiony odtwarzacz muzyki po podłączeniu słuchawek.</translation>
     </message>
     <message id="welcome4_accessible">
         <source>Lets set up some default situations next. You can customize them later to better suit your individual needs.</source>
-        <translation type="unfinished">Lets set up some default situations next. You can customize them later to better suit your individual needs.</translation>
+        <translation>Skonfigurujmy teraz kilka domyślnych sytuacji. Możesz je później dostosować do swoich potrzeb.</translation>
     </message>
     <message id="welcome5_accessible">
         <source>Choose your defaults</source>
-        <translation type="unfinished">Choose your defaults</translation>
+        <translation>Wybierz ustawienia domyślne</translation>
     </message>
     <message id="welcome6_accessible">
         <source>Now you&apos;re all set up! We wish you happy situations!</source>
-        <translation type="unfinished">Now you&apos;re all set up! We wish you happy situations!</translation>
+        <translation>Wszystko gotowe! Życzymy wielu udanych sytuacji!</translation>
     </message>
     <message id="close">
         <source>Close</source>
-        <translation type="unfinished">Close</translation>
+        <translation>Zamknij</translation>
     </message>
     <message id="filter_milliseconds">
         <source>Filter (ms)</source>
-        <translation type="unfinished">Filter (ms)</translation>
+        <translation>Filtr (ms)</translation>
     </message>
     <message id="note">
         <source>Note!</source>
-        <translation type="unfinished">Note!</translation>
+        <translation>Uwaga!</translation>
     </message>
     <message id="exit_description">
         <source>This will exit application UI.</source>
-        <translation type="unfinished">This will exit application UI.</translation>
+        <translation>Spowoduje to zamknięcie interfejsu aplikacji.</translation>
     </message>
     <message id="background_service">
         <source>Background service</source>
-        <translation type="unfinished">Background service</translation>
+        <translation>Usługa działająca w tle</translation>
     </message>
     <message id="daemon_install">
         <source>Background service launcher needs to be installed. Please first allow installation of unstrusted software in device settings and then continue. Restart the application or device if needed.</source>
-        <translation type="unfinished">Background service launcher needs to be installed. Please first allow installation of unstrusted software in device settings and then continue. Restart the application or device if needed.</translation>
+        <translation>Należy zainstalować program uruchamiający usługę działającą w tle. Najpierw zezwól na instalowanie niezaufanego oprogramowania w ustawieniach urządzenia, a następnie kontynuuj. W razie potrzeby uruchom ponownie aplikację lub urządzenie.</translation>
     </message>
     <message id="daemon_install_warning">
         <source>WARNING: Background service will run with root privileges. Proceed at your own risk!</source>
-        <translation type="unfinished">WARNING: Background service will run with root privileges. Proceed at your own risk!</translation>
+        <translation>OSTRZEŻENIE: Usługa działająca w tle będzie uruchomiona z uprawnieniami roota. Kontynuujesz na własne ryzyko!</translation>
     </message>
     <message id="startup">
         <source>Startup</source>
-        <translation type="unfinished">Startup</translation>
+        <translation>Uruchamianie</translation>
     </message>
     <message id="execute">
         <source>Execute</source>
-        <translation type="unfinished">Execute</translation>
+        <translation>Wykonaj</translation>
     </message>
     <message id="startup_type">
         <source>Type</source>
-        <translation type="unfinished">Type</translation>
+        <translation>Typ</translation>
     </message>
 </context>
 </TS>

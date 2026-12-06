@@ -33,7 +33,7 @@
     </message>
     <message id="mobilenetwork_off">
         <source>Off</source>
-        <translation type="unfinished">Off</translation>
+        <translation>Wyłączone</translation>
     </message>
 </context>
 </TS>

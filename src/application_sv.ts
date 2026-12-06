@@ -121,7 +121,7 @@ Situations använder den insamlade platsinformationen lokalt och endast för att
     </message>
     <message id="permission_call_screening_service">
         <source>Please set Situations as a call screening application.</source>
-        <translation type="unfinished">Please set Situations as a call screening application.</translation>
+        <translation>Ange Situations som app för samtalsscreening.</translation>
     </message>
     <message id="category_timelocation">
         <source>Time and Location</source>
@@ -153,7 +153,7 @@ Situations använder den insamlade platsinformationen lokalt och endast för att
     </message>
     <message id="timeout">
         <source>Timeout</source>
-        <translation>Timeout</translation>
+        <translation>Tidsgräns</translation>
     </message>
     <message id="tab_actions">
         <source>What</source>
@@ -211,7 +211,7 @@ appen!</translation>
     </message>
     <message id="application_locale">
         <source>Locale</source>
-        <translation>Plats</translation>
+        <translation>Språk</translation>
     </message>
     <message id="settings">
         <source>Settings</source>
@@ -287,7 +287,7 @@ appen!</translation>
     </message>
     <message id="welcome5">
         <source>Choose your defaults:</source>
-        <translation>Välj dina standardsitutioner:</translation>
+        <translation>Välj dina standardsituationer:</translation>
     </message>
     <message id="ok">
         <source>Ok</source>
@@ -311,11 +311,11 @@ appen!</translation>
     </message>
     <message id="startup_type_boot">
         <source>After boot</source>
-        <translation type="unfinished">After boot</translation>
+        <translation>Efter uppstart</translation>
     </message>
     <message id="startup_type_any">
         <source>At any time</source>
-        <translation type="unfinished">At any time</translation>
+        <translation>När som helst</translation>
     </message>
     <message id="default_assistant_description">
         <source>To use this feature, Situations must be selected as the default Assistant application in system settings.</source>
@@ -323,7 +323,7 @@ appen!</translation>
     </message>
     <message id="location_services_description">
         <source>To use this feature, location services must be enabled in system settings.</source>
-        <translation>Platstjänster måste vara aktiverat i systeminställningarna, för att använda den här funktionen.</translation>
+        <translation>Platstjänster måste vara aktiverade i systeminställningarna för att använda den här funktionen.</translation>
     </message>
     <message id="plugins_name">
         <source>Get all plugins!!</source>
@@ -347,7 +347,7 @@ appen!</translation>
     </message>
     <message id="uninstall">
         <source>Uninstall</source>
-        <translation>Avainstallera</translation>
+        <translation>Avinstallera</translation>
     </message>
     <message id="remove_situation">
         <source>Are you sure to remove situation: %1?</source>
@@ -415,7 +415,7 @@ appen!</translation>
     </message>
     <message id="restore">
         <source>Restore</source>
-        <translation type="unfinished">Restore</translation>
+        <translation>Återställ</translation>
     </message>
     <message id="icon_number">
         <source>Icon %1</source>
@@ -435,11 +435,11 @@ appen!</translation>
     </message>
     <message id="action_stateful">
         <source>Action remembers previous state</source>
-        <translation type="unfinished">Action remembers previous state</translation>
+        <translation>Åtgärden kommer ihåg föregående tillstånd</translation>
     </message>
     <message id="action_stateless">
         <source>Action runs once</source>
-        <translation type="unfinished">Action runs once</translation>
+        <translation>Åtgärden körs en gång</translation>
     </message>
     <message id="plugin_item_number">
         <source>%1 item %2</source>
@@ -527,15 +527,15 @@ appen!</translation>
     </message>
     <message id="startup">
         <source>Startup</source>
-        <translation type="unfinished">Startup</translation>
+        <translation>Uppstart</translation>
     </message>
     <message id="execute">
         <source>Execute</source>
-        <translation type="unfinished">Execute</translation>
+        <translation>Kör</translation>
     </message>
     <message id="startup_type">
         <source>Type</source>
-        <translation type="unfinished">Type</translation>
+        <translation>Typ</translation>
     </message>
 </context>
 </TS>

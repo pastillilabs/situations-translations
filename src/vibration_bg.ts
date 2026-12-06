@@ -5,27 +5,27 @@
     <name></name>
     <message id="vibration_name">
         <source>Vibration</source>
-        <translation type="unfinished">Vibration</translation>
+        <translation>Вибрация</translation>
     </message>
     <message id="vibration_description">
         <source>Vibration setting</source>
-        <translation type="unfinished">Vibration setting</translation>
+        <translation>Настройка на вибрацията</translation>
     </message>
     <message id="vibration_on">
         <source>Always</source>
-        <translation type="unfinished">Always</translation>
+        <translation>Винаги</translation>
     </message>
     <message id="vibration_silent">
         <source>Only when silent</source>
-        <translation type="unfinished">Only when silent</translation>
+        <translation>Само в безшумен режим</translation>
     </message>
     <message id="vibration_general">
         <source>Only when sounds on</source>
-        <translation type="unfinished">Only when sounds on</translation>
+        <translation>Само когато звукът е включен</translation>
     </message>
     <message id="vibration_off">
         <source>Never</source>
-        <translation type="unfinished">Never</translation>
+        <translation>Никога</translation>
     </message>
 </context>
 </TS>

@@ -9,7 +9,7 @@
     </message>
     <message id="bluetooth_description">
         <source>Bluetooth state setting</source>
-        <translation type="unfinished">Bluetooth State setting</translation>
+        <translation>蓝牙状态设置</translation>
     </message>
 </context>
 </TS>

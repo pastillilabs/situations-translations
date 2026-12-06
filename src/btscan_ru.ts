@@ -5,19 +5,19 @@
     <name></name>
     <message id="btscan_name">
         <source>Bluetooth Devices</source>
-        <translation type="unfinished">Bluetooth Devices</translation>
+        <translation>Устройства Bluetooth</translation>
     </message>
     <message id="btscan_description">
         <source>Simple nearby Bluetooth device detection</source>
-        <translation type="unfinished">Simple nearby bluetooth device detection</translation>
+        <translation>Простое обнаружение Bluetooth-устройств поблизости</translation>
     </message>
     <message id="btscanpro_name">
         <source>Bluetooth Devices Pro</source>
-        <translation type="unfinished">Bluetooth Devices Pro</translation>
+        <translation>Устройства Bluetooth Pro</translation>
     </message>
     <message id="btscanpro_description">
         <source>Advanced nearby Bluetooth device detection with address based search and scan interval selection</source>
-        <translation type="unfinished">Advanced nearby Bluetooth device detection with address based search and scan interval selection</translation>
+        <translation>Расширенное обнаружение устройств Bluetooth поблизости с поиском по адресу и выбором интервала сканирования</translation>
     </message>
     <message id="btscan_connection_name">
         <source>Device name</source>
@@ -25,7 +25,7 @@
     </message>
     <message id="btscan_connection_address">
         <source>Device address</source>
-        <translation type="unfinished">Device address</translation>
+        <translation>Адрес устройства</translation>
     </message>
     <message id="btscan_connections">
         <source>Devices</source>
@@ -41,31 +41,31 @@
     </message>
     <message id="btscan_interval">
         <source>Scan interval</source>
-        <translation type="unfinished">Scan interval</translation>
+        <translation>Интервал сканирования</translation>
     </message>
     <message id="btscan_interval_minutes" numerus="yes">
         <source>%n minute(s)</source>
-        <translation type="unfinished">
-            <numerusform>%n minute</numerusform>
-            <numerusform>%n minutes</numerusform>
-            <numerusform>%n minutes</numerusform>
+        <translation>
+            <numerusform>%n минута</numerusform>
+            <numerusform>%n минуты</numerusform>
+            <numerusform>%n минут</numerusform>
         </translation>
     </message>
     <message id="btscan_method">
         <source>Method</source>
-        <translation type="unfinished">Method</translation>
+        <translation>Метод</translation>
     </message>
     <message id="btscan_method_scanning">
         <source>Scan devices</source>
-        <translation type="unfinished">Scan devices</translation>
+        <translation>Сканировать устройства</translation>
     </message>
     <message id="btscan_method_active">
         <source>Active connection</source>
-        <translation type="unfinished">Active connection</translation>
+        <translation>Активное подключение</translation>
     </message>
     <message id="btscan_method_any">
         <source>Any connection</source>
-        <translation type="unfinished">Any connection</translation>
+        <translation>Любое подключение</translation>
     </message>
 </context>
 </TS>

@@ -5,11 +5,11 @@
     <name></name>
     <message id="donotdisturb_name">
         <source>Do Not Disturb</source>
-        <translation>Do Not Disturb</translation>
+        <translation>Не безпокойте</translation>
     </message>
     <message id="donotdisturb_description">
         <source>Do Not Disturb setting</source>
-        <translation type="unfinished">Do Not Disturb setting</translation>
+        <translation>Настройка на режима „Не безпокойте“</translation>
     </message>
 </context>
 </TS>

@@ -5,11 +5,11 @@
     <name></name>
     <message id="command_name">
         <source>Command</source>
-        <translation type="unfinished">Command</translation>
+        <translation>Commande</translation>
     </message>
     <message id="command_description">
         <source>Run any custom command</source>
-        <translation type="unfinished">Run any custom command</translation>
+        <translation>Exécuter une commande personnalisée</translation>
     </message>
 </context>
 </TS>

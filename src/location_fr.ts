@@ -25,22 +25,22 @@
     </message>
     <message id="location_interval">
         <source>Update interval</source>
-        <translation type="unfinished">Update interval</translation>
+        <translation>Intervalle de mise à jour</translation>
     </message>
     <message id="location_get_current">
         <source>Get current location</source>
-        <translation type="unfinished">Get current location</translation>
+        <translation>Obtenir la position actuelle</translation>
     </message>
     <message id="location_interval_minutes" numerus="yes">
         <source>%n minute(s)</source>
-        <translation type="unfinished">
+        <translation>
             <numerusform>%n minute</numerusform>
             <numerusform>%n minutes</numerusform>
         </translation>
     </message>
     <message id="location_disabled">
         <source>Please enable Location from system settings</source>
-        <translation type="unfinished">Please enable Location from system settings</translation>
+        <translation>Veuillez activer la localisation dans les paramètres système</translation>
     </message>
 </context>
 </TS>

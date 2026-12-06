@@ -9,7 +9,7 @@
     </message>
     <message id="time_description">
         <source>Current time and day</source>
-        <translation type="unfinished">Current time and day</translation>
+        <translation>Текущ час и ден</translation>
     </message>
     <message id="time_mo">
         <source>Mo</source>

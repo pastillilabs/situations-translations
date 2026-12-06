@@ -5,39 +5,39 @@
     <name></name>
     <message id="activity_name">
         <source>Activity</source>
-        <translation type="unfinished">Activity</translation>
+        <translation>Активност</translation>
     </message>
     <message id="activity_description">
         <source>Change situation based on current activity (like walking, cycling or driving).</source>
-        <translation type="unfinished">Change situation based on current activity (like walking, cycling or driving).</translation>
+        <translation>Промяна на ситуацията според текущата активност (например ходене, каране на велосипед или шофиране).</translation>
     </message>
     <message id="activity_invehicle">
         <source>In a vehicle</source>
-        <translation type="unfinished">In a vehicle</translation>
+        <translation>В превозно средство</translation>
     </message>
     <message id="activity_onbicycle">
         <source>On a bicycle</source>
-        <translation type="unfinished">On a bicycle</translation>
+        <translation>На велосипед</translation>
     </message>
     <message id="activity_still">
         <source>Still</source>
-        <translation type="unfinished">Still</translation>
+        <translation>В покой</translation>
     </message>
     <message id="activity_walking">
         <source>Walking</source>
-        <translation type="unfinished">Walking</translation>
+        <translation>Ходене</translation>
     </message>
     <message id="activity_running">
         <source>Running</source>
-        <translation type="unfinished">Running</translation>
+        <translation>Бягане</translation>
     </message>
     <message id="activity_confidence">
         <source>Confidence: %1%</source>
-        <translation type="unfinished">Confidence: %1%</translation>
+        <translation>Увереност: %1%</translation>
     </message>
     <message id="activity_interval">
         <source>Interval: %1s</source>
-        <translation type="unfinished">Interval: %1s</translation>
+        <translation>Интервал: %1s</translation>
     </message>
 </context>
 </TS>

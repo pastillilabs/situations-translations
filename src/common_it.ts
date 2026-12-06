@@ -5,7 +5,7 @@
     <name></name>
     <message id="as_root">
         <source>As root user</source>
-        <translation type="unfinished">As root user</translation>
+        <translation>Come utente root</translation>
     </message>
     <message id="at_end">
         <source>At situation end</source>
@@ -13,7 +13,7 @@
     </message>
     <message id="empty">
         <source>Empty</source>
-        <translation type="unfinished">Empty</translation>
+        <translation>Vuoto</translation>
     </message>
     <message id="hours">
         <source>Hours</source>

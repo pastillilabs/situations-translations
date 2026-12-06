@@ -5,11 +5,11 @@
     <name></name>
     <message id="ambience_name">
         <source>Ambience</source>
-        <translation type="unfinished">Ambience</translation>
+        <translation>Тема</translation>
     </message>
     <message id="ambience_description">
         <source>Ambience setting</source>
-        <translation type="unfinished">Ambience setting</translation>
+        <translation>Настройка на темата</translation>
     </message>
 </context>
 </TS>

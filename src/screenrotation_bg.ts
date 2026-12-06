@@ -5,11 +5,11 @@
     <name></name>
     <message id="screenrotation_name">
         <source>Screen Rotation</source>
-        <translation type="unfinished">Screen Rotation</translation>
+        <translation>Завъртане на екрана</translation>
     </message>
     <message id="screenrotation_description">
         <source>Screen auto rotation setting</source>
-        <translation type="unfinished">Screen auto rotation setting</translation>
+        <translation>Настройка за автоматично завъртане на екрана</translation>
     </message>
 </context>
 </TS>

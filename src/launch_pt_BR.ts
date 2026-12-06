@@ -9,11 +9,11 @@
     </message>
     <message id="launch_description">
         <source>Open selected application</source>
-        <translation type="unfinished">Open selected application</translation>
+        <translation>Abrir aplicativo selecionado</translation>
     </message>
     <message id="launch_select_application">
         <source>Select application</source>
-        <translation type="unfinished">Select application</translation>
+        <translation>Selecionar aplicativo</translation>
     </message>
 </context>
 </TS>

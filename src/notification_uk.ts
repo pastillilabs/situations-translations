@@ -5,27 +5,27 @@
     <name></name>
     <message id="notification_name">
         <source>Notification</source>
-        <translation type="unfinished">Notification</translation>
+        <translation>Сповіщення</translation>
     </message>
     <message id="notification_description">
         <source>Monitor notifications with keyword and pattern matching</source>
-        <translation type="unfinished">Monitor notifications with keyword and pattern matching</translation>
+        <translation>Стежити за сповіщеннями за ключовими словами та шаблонами</translation>
     </message>
     <message id="notification_package">
         <source>From package</source>
-        <translation type="unfinished">From package</translation>
+        <translation>З пакета</translation>
     </message>
     <message id="notification_package_placeholder">
         <source>Any</source>
-        <translation type="unfinished">Any</translation>
+        <translation>Будь-який</translation>
     </message>
     <message id="notification_keyword">
         <source>Keyword</source>
-        <translation type="unfinished">Keyword</translation>
+        <translation>Ключове слово</translation>
     </message>
     <message id="notification_pattern">
         <source>Pattern</source>
-        <translation type="unfinished">Pattern</translation>
+        <translation>Шаблон</translation>
     </message>
 </context>
 </TS>

@@ -5,15 +5,15 @@
     <name></name>
     <message id="volumecontact_name">
         <source>Contact Volume</source>
-        <translation type="unfinished">Contact Volume</translation>
+        <translation>Сила на звука за контакт</translation>
     </message>
     <message id="volumecontact_description">
         <source>Contact specific volume for incoming calls and SMS</source>
-        <translation type="unfinished">Contact specific volume for incoming calls and SMS</translation>
+        <translation>Отделна сила на звука за входящи повиквания и SMS от контакт</translation>
     </message>
     <message id="volumecontact_select_contact">
         <source>Select contact</source>
-        <translation type="unfinished">Select contact</translation>
+        <translation>Избор на контакт</translation>
     </message>
     <message id="volumecontact_silent">
         <source>Silent</source>

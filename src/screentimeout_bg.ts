@@ -5,24 +5,24 @@
     <name></name>
     <message id="screentimeout_name">
         <source>Screen Timeout</source>
-        <translation type="unfinished">Screen Timeout</translation>
+        <translation>Изчакване преди изключване на екрана</translation>
     </message>
     <message id="screentimeout_description">
         <source>Screen timeout setting</source>
-        <translation type="unfinished">Screen timeout setting</translation>
+        <translation>Настройка на времето за изключване на екрана</translation>
     </message>
     <message id="screentimeout_seconds" numerus="yes">
         <source>%n second(s)</source>
-        <translation type="unfinished">
-            <numerusform>%n second</numerusform>
-            <numerusform>%n seconds</numerusform>
+        <translation>
+            <numerusform>%n секунда</numerusform>
+            <numerusform>%n секунди</numerusform>
         </translation>
     </message>
     <message id="screentimeout_minutes" numerus="yes">
         <source>%n minute(s)</source>
-        <translation type="unfinished">
-            <numerusform>%n minute</numerusform>
-            <numerusform>%n minutes</numerusform>
+        <translation>
+            <numerusform>%n минута</numerusform>
+            <numerusform>%n минути</numerusform>
         </translation>
     </message>
 </context>

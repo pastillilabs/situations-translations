@@ -9,7 +9,7 @@
     </message>
     <message id="cell_description">
         <source>Simple mobile network cell detection</source>
-        <translation type="unfinished">Simple mobile network cell detection</translation>
+        <translation>Основно откриване на клетка на мобилната мрежа</translation>
     </message>
     <message id="cell_area_name">
         <source>Area name</source>

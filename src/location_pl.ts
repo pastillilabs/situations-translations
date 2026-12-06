@@ -25,18 +25,18 @@
     </message>
     <message id="location_interval">
         <source>Update interval</source>
-        <translation type="unfinished">Update interval</translation>
+        <translation>Interwał aktualizacji</translation>
     </message>
     <message id="location_get_current">
         <source>Get current location</source>
-        <translation type="unfinished">Get current location</translation>
+        <translation>Pobierz bieżącą lokalizację</translation>
     </message>
     <message id="location_interval_minutes" numerus="yes">
         <source>%n minute(s)</source>
-        <translation type="unfinished">
-            <numerusform>%n minute</numerusform>
-            <numerusform>%n minutes</numerusform>
-            <numerusform>%n minutes</numerusform>
+        <translation>
+            <numerusform>%n minuta</numerusform>
+            <numerusform>%n minuty</numerusform>
+            <numerusform>%n minut</numerusform>
         </translation>
     </message>
     <message id="location_disabled">

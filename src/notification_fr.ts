@@ -5,27 +5,27 @@
     <name></name>
     <message id="notification_name">
         <source>Notification</source>
-        <translation type="unfinished">Notification</translation>
+        <translation>Notification</translation>
     </message>
     <message id="notification_description">
         <source>Monitor notifications with keyword and pattern matching</source>
-        <translation type="unfinished">Monitor notifications with keyword and pattern matching</translation>
+        <translation>Surveiller les notifications avec correspondance de mots-clés et de motifs</translation>
     </message>
     <message id="notification_package">
         <source>From package</source>
-        <translation type="unfinished">From package</translation>
+        <translation>Depuis le paquet</translation>
     </message>
     <message id="notification_package_placeholder">
         <source>Any</source>
-        <translation type="unfinished">Any</translation>
+        <translation>N’importe lequel</translation>
     </message>
     <message id="notification_keyword">
         <source>Keyword</source>
-        <translation type="unfinished">Keyword</translation>
+        <translation>Mot-clé</translation>
     </message>
     <message id="notification_pattern">
         <source>Pattern</source>
-        <translation type="unfinished">Pattern</translation>
+        <translation>Motif</translation>
     </message>
 </context>
 </TS>

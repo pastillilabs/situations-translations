@@ -5,11 +5,11 @@
     <name></name>
     <message id="tethering_name">
         <source>Internet sharing</source>
-        <translation type="unfinished">Internet sharing</translation>
+        <translation>Спільний доступ до Інтернету</translation>
     </message>
     <message id="tethering_description">
         <source>Internet sharing (hotspot) setting</source>
-        <translation type="unfinished">Internet sharing (hotspot) setting</translation>
+        <translation>Налаштування спільного доступу до Інтернету (точка доступу)</translation>
     </message>
 </context>
 </TS>

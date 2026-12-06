@@ -21,19 +21,19 @@
     </message>
     <message id="copy_to_clipboard">
         <source>Copy to clipboard</source>
-        <translation type="unfinished">Copy to clipboard</translation>
+        <translation>Copiar para a área de transferência</translation>
     </message>
     <message id="filename">
         <source>Filename</source>
-        <translation type="unfinished">Filename</translation>
+        <translation>Nome do arquivo</translation>
     </message>
     <message id="clear_log_query">
         <source>Are you sure you want to clear log?</source>
-        <translation type="unfinished">Are you sure you want to clear log?</translation>
+        <translation>Tem certeza de que deseja limpar o registro?</translation>
     </message>
     <message id="copy_to_clipboard_done">
         <source>Copy to clipboard done</source>
-        <translation type="unfinished">Copy to clipboard done</translation>
+        <translation>Cópia para a área de transferência concluída</translation>
     </message>
 </context>
 </TS>

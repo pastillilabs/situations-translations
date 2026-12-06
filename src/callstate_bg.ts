@@ -5,23 +5,23 @@
     <name></name>
     <message id="callstate_name">
         <source>Call State</source>
-        <translation type="unfinished">Call State</translation>
+        <translation>Състояние на повикването</translation>
     </message>
     <message id="callstate_description">
         <source>Current call state</source>
-        <translation type="unfinished">Current call state</translation>
+        <translation>Текущо състояние на повикването</translation>
     </message>
     <message id="callstate_none">
         <source>None</source>
-        <translation type="unfinished">None</translation>
+        <translation>Няма</translation>
     </message>
     <message id="callstate_ringing">
         <source>Ringing</source>
-        <translation type="unfinished">Ringing</translation>
+        <translation>Звъни</translation>
     </message>
     <message id="callstate_active">
         <source>Active</source>
-        <translation type="unfinished">Active</translation>
+        <translation>Активно</translation>
     </message>
 </context>
 </TS>

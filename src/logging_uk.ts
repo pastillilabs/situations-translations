@@ -5,35 +5,35 @@
     <name></name>
     <message id="logging_name">
         <source>Log</source>
-        <translation type="unfinished">Log</translation>
+        <translation>Журнал</translation>
     </message>
     <message id="logging_description">
         <source>Keep log of situation changes</source>
-        <translation type="unfinished">Keep log of situation changes</translation>
+        <translation>Вести журнал змін ситуацій</translation>
     </message>
     <message id="open_log">
         <source>Open</source>
-        <translation type="unfinished">Open</translation>
+        <translation>Відкрити</translation>
     </message>
     <message id="clear_log">
         <source>Clear</source>
-        <translation type="unfinished">Clear</translation>
+        <translation>Очистити</translation>
     </message>
     <message id="copy_to_clipboard">
         <source>Copy to clipboard</source>
-        <translation type="unfinished">Copy to clipboard</translation>
+        <translation>Копіювати до буфера обміну</translation>
     </message>
     <message id="filename">
         <source>Filename</source>
-        <translation type="unfinished">Filename</translation>
+        <translation>Назва файлу</translation>
     </message>
     <message id="clear_log_query">
         <source>Are you sure you want to clear log?</source>
-        <translation type="unfinished">Are you sure you want to clear log?</translation>
+        <translation>Справді очистити журнал?</translation>
     </message>
     <message id="copy_to_clipboard_done">
         <source>Copy to clipboard done</source>
-        <translation type="unfinished">Copy to clipboard done</translation>
+        <translation>Копіювання до буфера обміну завершено</translation>
     </message>
 </context>
 </TS>

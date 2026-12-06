@@ -9,7 +9,7 @@
     </message>
     <message id="brightness_description">
         <source>Display brightness setting</source>
-        <translation type="unfinished">Display brightness setting</translation>
+        <translation>Налаштування яскравості дисплея</translation>
     </message>
     <message id="automatic">
         <source>Automatic</source>

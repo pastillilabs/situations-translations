@@ -5,19 +5,19 @@
     <name></name>
     <message id="notification_channel_launch">
         <source>Launch notifications</source>
-        <translation type="unfinished">Launch notifications</translation>
+        <translation>Notifiche di avvio</translation>
     </message>
     <message id="notification_channel_url">
         <source>Open URL notifications</source>
-        <translation type="unfinished">Open URL notifications</translation>
+        <translation>Notifiche di apertura URL</translation>
     </message>
     <message id="notification_title_launch">
         <source>Launch application:</source>
-        <translation type="unfinished">Launch application:</translation>
+        <translation>Avvia applicazione:</translation>
     </message>
     <message id="notification_title_url">
         <source>Open URL:</source>
-        <translation type="unfinished">Open URL:</translation>
+        <translation>Apri URL:</translation>
     </message>
     <message id="situation_name_separator">
         <source>, </source>

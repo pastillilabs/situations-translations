@@ -5,27 +5,27 @@
     <name></name>
     <message id="charger_connected">
         <source>Connected</source>
-        <translation type="unfinished">Connected</translation>
+        <translation>Свързано</translation>
     </message>
     <message id="charger_charging">
         <source>Charging</source>
-        <translation type="unfinished">Charging</translation>
+        <translation>Зареждане</translation>
     </message>
     <message id="charger_wireless">
         <source>Wireless</source>
-        <translation type="unfinished">Wireless</translation>
+        <translation>Безжично</translation>
     </message>
     <message id="charger_disconnected">
         <source>Disonnected</source>
-        <translation type="unfinished">Disonnected</translation>
+        <translation>Изключено</translation>
     </message>
     <message id="charger_name">
         <source>Charger</source>
-        <translation type="unfinished">Charger</translation>
+        <translation>Зарядно устройство</translation>
     </message>
     <message id="charger_description">
         <source>Charger state</source>
-        <translation type="unfinished">Charger state</translation>
+        <translation>Състояние на зарядното устройство</translation>
     </message>
 </context>
 </TS>

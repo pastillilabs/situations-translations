@@ -41,7 +41,7 @@ W związku z ciągłym rozwojem aplikacji, część funkcjonalności może być 
     </message>
     <message id="promo">
         <source>Put the smart on your smartphone!</source>
-        <translation>Put the smart on your smartphone!</translation>
+        <translation>Spraw, by Twój smartfon był jeszcze mądrzejszy!</translation>
     </message>
 </context>
 </TS>

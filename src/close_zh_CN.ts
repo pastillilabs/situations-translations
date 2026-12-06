@@ -9,7 +9,7 @@
     </message>
     <message id="close_description">
         <source>Close open application if possible</source>
-        <translation type="unfinished">Close open application if possible</translation>
+        <translation>如果可能，关闭已打开的应用程序</translation>
     </message>
     <message id="close_select_application">
         <source>Select application</source>

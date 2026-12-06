@@ -25,7 +25,7 @@
     </message>
     <message id="filename">
         <source>Filename</source>
-        <translation></translation>
+        <translation>Filename</translation>
     </message>
     <message id="clear_log_query">
         <source>Are you sure you want to clear log?</source>

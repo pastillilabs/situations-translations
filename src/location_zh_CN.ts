@@ -25,16 +25,16 @@
     </message>
     <message id="location_interval">
         <source>Update interval</source>
-        <translation type="unfinished">Update interval</translation>
+        <translation>更新间隔</translation>
     </message>
     <message id="location_get_current">
         <source>Get current location</source>
-        <translation type="unfinished">Get current location</translation>
+        <translation>获取当前位置</translation>
     </message>
     <message id="location_interval_minutes" numerus="yes">
         <source>%n minute(s)</source>
-        <translation type="unfinished">
-            <numerusform>%n minutes</numerusform>
+        <translation>
+            <numerusform>%n 分钟</numerusform>
         </translation>
     </message>
     <message id="location_disabled">

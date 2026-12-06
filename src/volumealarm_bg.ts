@@ -5,11 +5,11 @@
     <name></name>
     <message id="volumealarm_name">
         <source>Alarm Volume</source>
-        <translation type="unfinished">Alarm Volume</translation>
+        <translation>Сила на звука на алармата</translation>
     </message>
     <message id="volumealarm_description">
         <source>Alarm volume setting</source>
-        <translation type="unfinished">Alarm volume setting</translation>
+        <translation>Настройка на силата на звука на алармата</translation>
     </message>
 </context>
 </TS>

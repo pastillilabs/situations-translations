@@ -9,7 +9,7 @@
     </message>
     <message id="wlanscan_description">
         <source>Simple search for available WiFi networks</source>
-        <translation type="unfinished">Simple search for available WiFi networks</translation>
+        <translation>简单搜索可用的 Wi-Fi 网络</translation>
     </message>
     <message id="wlanscanpro_name">
         <source>WiFi Networks Pro</source>
@@ -17,7 +17,7 @@
     </message>
     <message id="wlanscanpro_description">
         <source>Advanced search for available WiFi networks with address based search and scan interval selection</source>
-        <translation type="unfinished">Advanced search for available WiFi networks with address based search and scan interval selection</translation>
+        <translation>通过基于地址的搜索和扫描间隔选择高级搜索可用的 Wi-Fi 网络</translation>
     </message>
     <message id="wlanscan_connection_name">
         <source>Network name</source>

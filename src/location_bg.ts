@@ -5,42 +5,42 @@
     <name></name>
     <message id="location_latitude">
         <source>Latitude: %1</source>
-        <translation type="unfinished">Latitude: %1</translation>
+        <translation>Географска ширина: %1</translation>
     </message>
     <message id="location_longitude">
         <source>Longitude: %1</source>
-        <translation type="unfinished">Longitude: %1</translation>
+        <translation>Географска дължина: %1</translation>
     </message>
     <message id="location_radius">
         <source>Radius: %1</source>
-        <translation type="unfinished">Radius: %1</translation>
+        <translation>Радиус: %1</translation>
     </message>
     <message id="location_name">
         <source>Location</source>
-        <translation type="unfinished">Location</translation>
+        <translation>Местоположение</translation>
     </message>
     <message id="location_description">
         <source>Location condition using the best available positioning method</source>
-        <translation type="unfinished">Location condition using the best available positioning method</translation>
+        <translation>Условие за местоположение, използващо най-добрия наличен метод за позициониране</translation>
     </message>
     <message id="location_interval">
         <source>Update interval</source>
-        <translation type="unfinished">Update interval</translation>
+        <translation>Интервал на актуализиране</translation>
     </message>
     <message id="location_interval_minutes" numerus="yes">
         <source>%n minute(s)</source>
-        <translation type="unfinished">
-            <numerusform>%n minute</numerusform>
-            <numerusform>%n minutes</numerusform>
+        <translation>
+            <numerusform>%n минута</numerusform>
+            <numerusform>%n минути</numerusform>
         </translation>
     </message>
     <message id="location_get_current">
         <source>Get current location</source>
-        <translation type="unfinished">Get current location</translation>
+        <translation>Получаване на текущото местоположение</translation>
     </message>
     <message id="location_disabled">
         <source>Please enable Location from system settings</source>
-        <translation type="unfinished">Please enable Location from system settings</translation>
+        <translation>Моля, включете местоположението от системните настройки</translation>
     </message>
 </context>
 </TS>

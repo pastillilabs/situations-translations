@@ -5,7 +5,7 @@
     <name></name>
     <message id="as_root">
         <source>As root user</source>
-        <translation type="unfinished">As root user</translation>
+        <translation>Від імені користувача root</translation>
     </message>
     <message id="at_end">
         <source>At situation end</source>
@@ -13,15 +13,15 @@
     </message>
     <message id="empty">
         <source>Empty</source>
-        <translation type="unfinished">Empty</translation>
+        <translation>Порожньо</translation>
     </message>
     <message id="hours">
         <source>Hours</source>
-        <translation type="unfinished">Hours</translation>
+        <translation>Години</translation>
     </message>
     <message id="minutes">
         <source>Minutes</source>
-        <translation type="unfinished">Minutes</translation>
+        <translation>Хвилини</translation>
     </message>
     <message id="on">
         <source>On</source>
@@ -41,7 +41,7 @@
     </message>
     <message id="equals">
         <source>Exactly</source>
-        <translation type="unfinished">Exactly</translation>
+        <translation>Точно</translation>
     </message>
 </context>
 </TS>

@@ -5,11 +5,11 @@
     <name></name>
     <message id="display_name">
         <source>Display</source>
-        <translation type="unfinished">Display</translation>
+        <translation>Écran</translation>
     </message>
     <message id="display_description">
         <source>Display on/off state</source>
-        <translation type="unfinished">Display on/off state</translation>
+        <translation>État marche/arrêt de l’écran</translation>
     </message>
 </context>
 </TS>

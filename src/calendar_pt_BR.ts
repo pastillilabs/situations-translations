@@ -9,7 +9,7 @@
     </message>
     <message id="calendar_description">
         <source>Simple calendar event detection</source>
-        <translation type="unfinished">Simple calendar event detection</translation>
+        <translation>Detecção simples de eventos do calendário</translation>
     </message>
     <message id="calendarpro_name">
         <source>Calendar Pro</source>
@@ -17,7 +17,7 @@
     </message>
     <message id="calendarpro_description">
         <source>Advanced calendar event detection with keyword search and calendar selection</source>
-        <translation type="unfinished">Advanced calendar event detection with keyword search and calendar selection</translation>
+        <translation>Detecção avançada de eventos do calendário com pesquisa por palavra-chave e seleção de calendário</translation>
     </message>
     <message id="events">
         <source>Events</source>
@@ -41,23 +41,23 @@
     </message>
     <message id="events_availability">
         <source>Availability</source>
-        <translation type="unfinished">Availability</translation>
+        <translation>Disponibilidade</translation>
     </message>
     <message id="events_availability_any">
         <source>Any</source>
-        <translation type="unfinished">Any</translation>
+        <translation>Qualquer</translation>
     </message>
     <message id="events_availability_busy">
         <source>Busy</source>
-        <translation type="unfinished">Busy</translation>
+        <translation>Ocupado</translation>
     </message>
     <message id="events_availability_free">
         <source>Free</source>
-        <translation type="unfinished">Free</translation>
+        <translation>Livre</translation>
     </message>
     <message id="events_availability_tentative">
         <source>Tentative</source>
-        <translation type="unfinished">Tentative</translation>
+        <translation>Provisório</translation>
     </message>
     <message id="events_all">
         <source>Any event</source>

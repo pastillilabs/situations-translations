@@ -5,11 +5,11 @@
     <name></name>
     <message id="nfcstate_name">
         <source>NFC</source>
-        <translation type="unfinished">NFC</translation>
+        <translation>NFC</translation>
     </message>
     <message id="nfcstate_description">
         <source>NFC setting</source>
-        <translation type="unfinished">NFC setting</translation>
+        <translation>Настройка NFC</translation>
     </message>
 </context>
 </TS>

@@ -5,11 +5,11 @@
     <name></name>
     <message id="missedcalls_name">
         <source>Missed Calls</source>
-        <translation type="unfinished">Missed Calls</translation>
+        <translation>Appels manqués</translation>
     </message>
     <message id="missedcalls_description">
         <source>There are missed calls in the call log</source>
-        <translation type="unfinished">There are missed calls in the call log</translation>
+        <translation>Des appels manqués figurent dans le journal des appels</translation>
     </message>
 </context>
 </TS>

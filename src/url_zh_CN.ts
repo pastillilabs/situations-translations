@@ -9,11 +9,11 @@
     </message>
     <message id="url_description">
         <source>Open URL in a browser</source>
-        <translation type="unfinished">Open URL in a browser</translation>
+        <translation>在浏览器中打开 URL</translation>
     </message>
     <message id="url">
         <source>URL</source>
-        <translation type="unfinished">URL</translation>
+        <translation>URL</translation>
     </message>
 </context>
 </TS>

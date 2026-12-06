@@ -5,11 +5,11 @@
     <name></name>
     <message id="volumesystem_name">
         <source>System Volume</source>
-        <translation type="unfinished">System Volume</translation>
+        <translation>Системна гучність</translation>
     </message>
     <message id="volumesystem_description">
         <source>System volume setting</source>
-        <translation type="unfinished">System volume setting</translation>
+        <translation>Налаштування системної гучності</translation>
     </message>
 </context>
 </TS>

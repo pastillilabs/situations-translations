@@ -5,15 +5,15 @@
     <name></name>
     <message id="close_name">
         <source>Close</source>
-        <translation type="unfinished">Close</translation>
+        <translation>Затваряне</translation>
     </message>
     <message id="close_description">
         <source>Close open application if possible</source>
-        <translation type="unfinished">Close open application if possible</translation>
+        <translation>Затвори отвореното приложение, ако е възможно</translation>
     </message>
     <message id="close_select_application">
         <source>Select application</source>
-        <translation type="unfinished">Select application</translation>
+        <translation>Избор на приложение</translation>
     </message>
 </context>
 </TS>

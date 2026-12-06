@@ -5,11 +5,11 @@
     <name></name>
     <message id="ringtone_name">
         <source>Ringtone</source>
-        <translation type="unfinished">Ringtone</translation>
+        <translation>Мелодия на звънене</translation>
     </message>
     <message id="ringtone_description">
         <source>Ringtone setting</source>
-        <translation type="unfinished">Ringtone setting</translation>
+        <translation>Настройка на мелодията на звънене</translation>
     </message>
 </context>
 </TS>

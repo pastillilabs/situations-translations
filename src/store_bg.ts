@@ -41,7 +41,7 @@ Situations ви помага да се отървете от рутинните 
     </message>
     <message id="promo">
         <source>Put the smart on your smartphone!</source>
-        <translation>Put the smart on your smartphone!</translation>
+        <translation>Направете смартфона си по-умен!</translation>
     </message>
 </context>
 </TS>

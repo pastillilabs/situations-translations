@@ -5,11 +5,11 @@
     <name></name>
     <message id="gps_name">
         <source>GPS</source>
-        <translation type="unfinished">GPS</translation>
+        <translation>GPS</translation>
     </message>
     <message id="gps_description">
         <source>GPS setting</source>
-        <translation type="unfinished">GPS setting</translation>
+        <translation>Réglage du GPS</translation>
     </message>
 </context>
 </TS>

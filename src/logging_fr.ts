@@ -5,35 +5,35 @@
     <name></name>
     <message id="logging_name">
         <source>Log</source>
-        <translation type="unfinished">Log</translation>
+        <translation>Journal</translation>
     </message>
     <message id="logging_description">
         <source>Keep log of situation changes</source>
-        <translation type="unfinished">Keep log of situation changes</translation>
+        <translation>Conserver un journal des changements de situation</translation>
     </message>
     <message id="open_log">
         <source>Open</source>
-        <translation type="unfinished">Open</translation>
+        <translation>Ouvrir</translation>
     </message>
     <message id="clear_log">
         <source>Clear</source>
-        <translation type="unfinished">Clear</translation>
+        <translation>Effacer</translation>
     </message>
     <message id="copy_to_clipboard">
         <source>Copy to clipboard</source>
-        <translation type="unfinished">Copy to clipboard</translation>
+        <translation>Copier dans le presse-papiers</translation>
     </message>
     <message id="filename">
         <source>Filename</source>
-        <translation type="unfinished">Filename</translation>
+        <translation>Nom du fichier</translation>
     </message>
     <message id="clear_log_query">
         <source>Are you sure you want to clear log?</source>
-        <translation type="unfinished">Are you sure you want to clear log?</translation>
+        <translation>Voulez-vous vraiment effacer le journal ?</translation>
     </message>
     <message id="copy_to_clipboard_done">
         <source>Copy to clipboard done</source>
-        <translation type="unfinished">Copy to clipboard done</translation>
+        <translation>Copie dans le presse-papiers effectuée</translation>
     </message>
 </context>
 </TS>

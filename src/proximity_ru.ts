@@ -5,11 +5,11 @@
     <name></name>
     <message id="proximity_name">
         <source>Proximity Sensor</source>
-        <translation type="unfinished">Proximity Sensor</translation>
+        <translation>Датчик приближения</translation>
     </message>
     <message id="proximity_description">
         <source>Detect objects being close to the device</source>
-        <translation type="unfinished">Detect objects being close to the device</translation>
+        <translation>Обнаружение объектов рядом с устройством</translation>
     </message>
 </context>
 </TS>

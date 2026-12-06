@@ -5,19 +5,19 @@
     <name></name>
     <message id="notification_channel_launch">
         <source>Launch notifications</source>
-        <translation type="unfinished">Launch notifications</translation>
+        <translation>Известия за стартиране</translation>
     </message>
     <message id="notification_channel_url">
         <source>Open URL notifications</source>
-        <translation type="unfinished">Open URL notifications</translation>
+        <translation>Известия за отваряне на URL адрес</translation>
     </message>
     <message id="notification_title_launch">
         <source>Launch application:</source>
-        <translation type="unfinished">Launch application:</translation>
+        <translation>Стартиране на приложение:</translation>
     </message>
     <message id="notification_title_url">
         <source>Open URL:</source>
-        <translation type="unfinished">Open URL:</translation>
+        <translation>Отваряне на URL адрес:</translation>
     </message>
     <message id="situation_name_separator">
         <source>, </source>
