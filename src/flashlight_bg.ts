@@ -5,11 +5,11 @@
     <name></name>
     <message id="flashlight_name">
         <source>Flashlight State</source>
-        <translation type="unfinished">Flashlight State</translation>
+        <translation>Състояние на фенерчето</translation>
     </message>
     <message id="flashlight_description">
         <source>Flashlight state setting</source>
-        <translation type="unfinished">Flashlight state setting</translation>
+        <translation>Настройка за състоянието на фенерчето</translation>
     </message>
 </context>
 </TS>
