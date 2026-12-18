@@ -123,6 +123,10 @@ L’app Situations utilizza le informazioni sulla posizione raccolte localmente 
         <source>Please set Situations as a call screening application.</source>
         <translation>Imposta Situations come applicazione di filtro delle chiamate.</translation>
     </message>
+    <message id="permission_ncf_tag_scanning">
+        <source>Please allow Situations to read NFC tags.</source>
+        <translation type="unfinished">Please allow Situations to read NFC tags.</translation>
+    </message>
     <message id="category_timelocation">
         <source>Time and Location</source>
         <translation>Data e posizione</translation>

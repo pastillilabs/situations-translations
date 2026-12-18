@@ -123,6 +123,10 @@ Situations käyttää paikannustietoja ainoastaan tilanteiden aktivoimiseksi pai
         <source>Please set Situations as a call screening application.</source>
         <translation>Sovellus tarvitsee oikeuden toimia soittojen suodattimena.</translation>
     </message>
+    <message id="permission_ncf_tag_scanning">
+        <source>Please allow Situations to read NFC tags.</source>
+        <translation>Sovellus tarvitsee luvan lukea NFC-tunnisteita.</translation>
+    </message>
     <message id="category_timelocation">
         <source>Time and Location</source>
         <translation>Aika ja Paikka</translation>

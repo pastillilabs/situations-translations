@@ -27,5 +27,9 @@
         <source>Turn on NFC</source>
         <translation>Turn on NFC</translation>
     </message>
+    <message id="remove_tag">
+        <source>Are you sure to remove tag: %1?</source>
+        <translation>Are you sure to remove tag: %1?</translation>
+    </message>
 </context>
 </TS>

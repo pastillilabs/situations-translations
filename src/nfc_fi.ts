@@ -27,5 +27,9 @@
         <source>Turn on NFC</source>
         <translation>NFC päälle</translation>
     </message>
+    <message id="remove_tag">
+        <source>Are you sure to remove tag: %1?</source>
+        <translation>Haluatko varmasti poistaa tunnisteen: %1?</translation>
+    </message>
 </context>
 </TS>

@@ -124,6 +124,10 @@ Situations 应用会在本地使用收集到的位置信息，并仅用于激活
         <source>Please set Situations as a call screening application.</source>
         <translation>请将 Situations 设置为来电筛选应用程序。</translation>
     </message>
+    <message id="permission_ncf_tag_scanning">
+        <source>Please allow Situations to read NFC tags.</source>
+        <translation type="unfinished">Please allow Situations to read NFC tags.</translation>
+    </message>
     <message id="category_timelocation">
         <source>Time and Location</source>
         <translation>时间和位置</translation>

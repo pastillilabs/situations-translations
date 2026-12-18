@@ -123,6 +123,10 @@ Situations använder den insamlade platsinformationen lokalt och endast för att
         <source>Please set Situations as a call screening application.</source>
         <translation>Ange Situations som app för samtalsscreening.</translation>
     </message>
+    <message id="permission_ncf_tag_scanning">
+        <source>Please allow Situations to read NFC tags.</source>
+        <translation type="unfinished">Please allow Situations to read NFC tags.</translation>
+    </message>
     <message id="category_timelocation">
         <source>Time and Location</source>
         <translation>Tid och plats</translation>
