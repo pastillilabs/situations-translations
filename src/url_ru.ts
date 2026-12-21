@@ -9,11 +9,11 @@
     </message>
     <message id="url_description">
         <source>Open URL in a browser</source>
-        <translation>Открыть URL в браузере</translation>
+        <translation>Открыть ссылку в браузере</translation>
     </message>
     <message id="url">
         <source>URL</source>
-        <translation>URL</translation>
+        <translation>Ссылка</translation>
     </message>
 </context>
 </TS>
