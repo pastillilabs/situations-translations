@@ -29,7 +29,7 @@
     </message>
     <message id="remove_tag">
         <source>Are you sure to remove tag: %1?</source>
-        <translation type="unfinished">Are you sure to remove tag: %1?</translation>
+        <translation type="unfinished">Вы действительно хотите удалить метку?: %1?</translation>
     </message>
 </context>
 </TS>
